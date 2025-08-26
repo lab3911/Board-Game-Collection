@@ -1,0 +1,1856 @@
+[
+  {
+    "name": "Acquire",
+    "image": "https://cf.geekdo-images.com/gIQlWhlaqjPiunZjjwz_XA__original/img/ZRnstiRspAWMorOn6UKoKx9ibwI=/0x0/filters:format(jpeg)/pic8483227.jpg",
+    "year": 1964,
+    "mechanics": "Connections,End Game Bonuses,Hand Management,Hidden Victory Points,Income,Investment,Market,Pattern Building,Square Grid,Stock Holding,Tile Placement,Victory Points as a Resource",
+    "categories": "Economic,Territory Building",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Alibi",
+    "image": "https://cf.geekdo-images.com/EbUNCO4M7bh1ctCCv3ALGA__original/img/WC38ulbu-naw5vBwlziNpbmv4RM=/0x0/filters:format(jpeg)/pic1511858.jpg",
+    "year": 1993,
+    "mechanics": "Set Collection,Trading",
+    "categories": "Card Game,Deduction,Murder / Mystery",
+    "min_players": 3,
+    "max_players": 10
+  },
+  {
+    "name": "Ark Nova",
+    "image": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__original/img/g4S18szTdrXCdIwVKzMKrZrYAcM=/0x0/filters:format(jpeg)/pic6293412.jpg",
+    "year": 2021,
+    "mechanics": "Contracts,End Game Bonuses,Events,Grid Coverage,Hand Management,Hexagon Grid,Income,Increase Value of Unchosen Resources,Open Drafting,Race,Set Collection,Solo / Solitaire Game,Tags,Tile Placement,Track Movement,Variable Player Powers,Variable Set-up",
+    "categories": "Animals,Card Game,Economic,Environmental",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Azul",
+    "image": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__original/img/AkbtYVc6xXJF3c9EUrakklcclKw=/0x0/filters:format(png)/pic6973671.png",
+    "year": 2017,
+    "mechanics": "End Game Bonuses,Grid Coverage,Open Drafting,Pattern Building,Set Collection,Square Grid,Tile Placement,Turn Order: Claim Action",
+    "categories": "Abstract Strategy,Renaissance",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Backgammon",
+    "image": "https://cf.geekdo-images.com/QQCaOWVN1uCcjCq-2dbXbw__original/img/Pubee4eifF0Pym4Gig55W6BZFcc=/0x0/filters:format(jpeg)/pic342451.jpg",
+    "year": -3000,
+    "mechanics": "Betting and Bluffing,Dice Rolling,Race,Roll / Spin and Move,Score-and-Reset Game,Static Capture,Track Movement",
+    "categories": "Abstract Strategy,Dice",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Balderdash",
+    "image": "https://cf.geekdo-images.com/hXNqiCcLt9AJzcqBSsyKiQ__original/img/77EMP3lRlpwjMTGP1cHQqv7w5lk=/0x0/filters:format(jpeg)/pic5121000.jpg",
+    "year": 1984,
+    "mechanics": "Paper-and-Pencil,Voting",
+    "categories": "Bluffing,Party Game,Word Game",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "BANG! The Dice Game",
+    "image": "https://cf.geekdo-images.com/BLTFau1Ue-gjX6geQdYrjQ__original/img/3CcRDvDttHpWLP6wc_jZHufTfl4=/0x0/filters:format(jpeg)/pic2909713.jpg",
+    "year": 2013,
+    "mechanics": "Dice Rolling,Hidden Roles,Player Elimination,Push Your Luck,Re-rolling and Locking,Team-Based Game,Variable Player Powers",
+    "categories": "American West,Bluffing,Deduction,Dice,Fighting,Party Game",
+    "min_players": 3,
+    "max_players": 8
+  },
+  {
+    "name": "Battlestar Galactica: Starship Battles \u00e2\u20ac\u201c Scar Cylon Raider",
+    "image": "https://cf.geekdo-images.com/rIiejQpeoubbgPb4lcYexg__original/img/iStDHZ4bDzzPnBaILNZDnRLlHKs=/0x0/filters:format(png)/pic4662206.png",
+    "year": 2019,
+    "mechanics": "Action Queue,Dice Rolling,Simulation,Simultaneous Action Selection,Variable Player Powers",
+    "categories": "Aviation / Flight,Bluffing,Expansion for Base-game,Miniatures,Movies / TV / Radio theme,Science Fiction",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Battlestar Galactica: Starship Battles \u00e2\u20ac\u201c Starbuck: Viper MK. II",
+    "image": "https://cf.geekdo-images.com/QDSUGNfEhz5XoYSZw4vKhQ__original/img/S8sMUzXNED_F4kLL723jLUagKT8=/0x0/filters:format(png)/pic4662209.png",
+    "year": 2019,
+    "mechanics": "Action Queue,Dice Rolling,Simulation,Simultaneous Action Selection,Variable Player Powers",
+    "categories": "Aviation / Flight,Bluffing,Expansion for Base-game,Miniatures,Movies / TV / Radio theme,Science Fiction",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Battlestar Galactica: Starship Battles \u00e2\u20ac\u201c Starter Set",
+    "image": "https://cf.geekdo-images.com/lhn8Q_5jZzZ7fdgwP2Ex1g__original/img/mknTXkTVaAWxyBp8OMzGTJ7Ssfk=/0x0/filters:format(png)/pic4308588.png",
+    "year": 2018,
+    "mechanics": "Action Queue,Movement Template,Player Elimination,Programmed Movement,Scenario / Mission / Campaign Game,Simulation,Simultaneous Action Selection,Team-Based Game,Variable Player Powers",
+    "categories": "Aviation / Flight,Miniatures,Movies / TV / Radio theme,Science Fiction,Wargame",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Battlestar Galactica: The Board Game",
+    "image": "https://cf.geekdo-images.com/5Q2w2rFJiFI_uV89KP6ECg__original/img/MYuRAKLRAGlIQTph2XKWjzqT7sQ=/0x0/filters:format(jpeg)/pic354500.jpg",
+    "year": 2008,
+    "mechanics": "Area Movement,Dice Rolling,Hand Management,Hidden Roles,Once-Per-Game Abilities,Role Playing,Semi-Cooperative Game,Team-Based Game,Traitor Game,Variable Player Powers,Variable Set-up,Voting",
+    "categories": "Bluffing,Deduction,Movies / TV / Radio theme,Political,Science Fiction,Space Exploration,Spies / Secret Agents",
+    "min_players": 3,
+    "max_players": 7
+  },
+  {
+    "name": "Battlestar Galactica: The Board Game \u00e2\u20ac\u201c Daybreak Expansion",
+    "image": "https://cf.geekdo-images.com/ntb5gU561f6cUJSzyARaKQ__original/img/xZZh1bm0ciJdRXXUoivSli9rY8k=/0x0/filters:format(jpeg)/pic1639528.jpg",
+    "year": 2013,
+    "mechanics": "Dice Rolling,Hand Management,Role Playing,Team-Based Game,Traitor Game,Variable Player Powers",
+    "categories": "Bluffing,Deduction,Expansion for Base-game,Movies / TV / Radio theme,Political,Science Fiction,Space Exploration,Spies / Secret Agents",
+    "min_players": 3,
+    "max_players": 7
+  },
+  {
+    "name": "Battlestar Galactica: The Board Game \u00e2\u20ac\u201c Exodus Expansion",
+    "image": "https://cf.geekdo-images.com/VgkJx7tlIZcZs_PAvNT00A__original/img/oEosUdSLwHyBRUOvrlB8y4DG8eU=/0x0/filters:format(jpeg)/pic834119.jpg",
+    "year": 2010,
+    "mechanics": "Dice Rolling,Hand Management,Role Playing,Team-Based Game,Traitor Game,Variable Player Powers",
+    "categories": "Bluffing,Deduction,Expansion for Base-game,Movies / TV / Radio theme,Political,Science Fiction,Space Exploration,Spies / Secret Agents",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Battlestar Galactica: The Board Game \u00e2\u20ac\u201c Pegasus Expansion",
+    "image": "https://cf.geekdo-images.com/gIFO3gX6AxkdLZMK2vfZtA__original/img/0YNNkB8DxzcPPmnZ3Gwgnxeuvmg=/0x0/filters:format(jpeg)/pic512021.jpg",
+    "year": 2009,
+    "mechanics": "Dice Rolling,Hand Management,Role Playing,Team-Based Game,Traitor Game,Variable Player Powers",
+    "categories": "Bluffing,Deduction,Expansion for Base-game,Movies / TV / Radio theme,Political,Science Fiction,Space Exploration,Spies / Secret Agents",
+    "min_players": 3,
+    "max_players": 7
+  },
+  {
+    "name": "Betrayal at House on the Hill",
+    "image": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__original/img/7R6yYk8A2eUMmSDaxGjae5SceGI=/0x0/filters:format(png)/pic5146864.png",
+    "year": 2004,
+    "mechanics": "Dice Rolling,Map Addition,Modular Board,Player Elimination,Role Playing,Storytelling,Team-Based Game,Traitor Game,Variable Player Powers",
+    "categories": "Adventure,Exploration,Horror,Miniatures",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Blink",
+    "image": "https://cf.geekdo-images.com/3dIGGmZpEj8ND0WwBWGtDw__original/img/6EifG7D8YEKnT65VGKfbyc6sSss=/0x0/filters:format(png)/pic8946171.png",
+    "year": 1995,
+    "mechanics": "Hand Management,Pattern Recognition,Speed Matching",
+    "categories": "Action / Dexterity,Card Game,Children's Game,Real-time,Sports",
+    "min_players": 2,
+    "max_players": 3
+  },
+  {
+    "name": "Blokus",
+    "image": "https://cf.geekdo-images.com/96YA5wUJDxtPkmPxemr5Qg__original/img/sdX6o0TZpXjsDMw071k2P80wpYw=/0x0/filters:format(jpeg)/pic2197702.jpg",
+    "year": 2000,
+    "mechanics": "Chaining,Enclosure,Grid Coverage,Hand Management,Player Elimination,Square Grid,Tile Placement",
+    "categories": "Abstract Strategy,Territory Building",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Blood on the Clocktower",
+    "image": "https://cf.geekdo-images.com/HINb2nkFn5IiZxAlzQIs4g__original/img/e7izEwSmnBPiErsIF6hlWbgybBE=/0x0/filters:format(jpeg)/pic7009391.jpg",
+    "year": 2022,
+    "mechanics": "Betting and Bluffing,Deduction,Hidden Roles,Negotiation,Player Elimination,Prisoner's Dilemma,Rock-Paper-Scissors,Roles with Asymmetric Information,Team-Based Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Deduction,Murder / Mystery,Party Game",
+    "min_players": 6,
+    "max_players": 21
+  },
+  {
+    "name": "Blueprints of Mad King Ludwig",
+    "image": "https://cf.geekdo-images.com/inSFynpmGq7s4Dx9IYZnRw__original/img/HAW5RNmbjYQOY4U2TsWK4RoT43s=/0x0/filters:format(jpeg)/pic7275398.jpg",
+    "year": 2024,
+    "mechanics": "Drawing,End Game Bonuses,Grid Coverage,Line Drawing,Open Drafting,Paper-and-Pencil,Solo / Solitaire Game,Square Grid,Variable Player Powers",
+    "categories": "Post-Napoleonic,Puzzle",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Boggle",
+    "image": "https://cf.geekdo-images.com/dsI6-jUj8mzOuC6gL4e42w__original/img/xf5XFqvj3TZxf3B_z9xR6lyGxic=/0x0/filters:format(jpeg)/pic7024967.jpg",
+    "year": 1972,
+    "mechanics": "Dice Rolling,Paper-and-Pencil,Pattern Recognition,Spelling",
+    "categories": "Dice,Real-time,Word Game",
+    "min_players": 1,
+    "max_players": 8
+  },
+  {
+    "name": "BOLD",
+    "image": "https://cf.geekdo-images.com/X8MwsLtg3UiOMy2zbiGB1Q__original/img/-rUI77srhRnYtDPsm1rA3exAnuA=/0x0/filters:format(jpeg)/pic3408589.jpg",
+    "year": 2016,
+    "mechanics": "Memory,Push Your Luck",
+    "categories": "Card Game",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "boop.",
+    "image": "https://cf.geekdo-images.com/LPZHyg3KP_JI0x5CRut9lQ__original/img/qV7_RqqlgH_Cn_VXt8MLiGKC97U=/0x0/filters:format(png)/pic6643190.png",
+    "year": 2022,
+    "mechanics": "Grid Movement,Pattern Building,Race,Slide / Push,Square Grid,Take That",
+    "categories": "Abstract Strategy,Animals",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Bunny Kingdom",
+    "image": "https://cf.geekdo-images.com/Noz8-u1ba828WUv69pTXKg__original/img/UsuOzkr2-QWs5KPyOhWS5s02Uug=/0x0/filters:format(jpeg)/pic3613444.jpg",
+    "year": 2017,
+    "mechanics": "Area Majority / Influence,Closed Drafting,End Game Bonuses,Grid Coverage,Hand Management,Simultaneous Action Selection,Square Grid",
+    "categories": "Animals,Medieval,Territory Building",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Burke's Gambit",
+    "image": "https://cf.geekdo-images.com/2X3BSFKK4QdJNqWPh6uVpA__original/img/8DW2ck7NtTufSIaSpth_spvoecc=/0x0/filters:format(png)/pic3139932.png",
+    "year": 2016,
+    "mechanics": "Dice Rolling,Memory,Player Elimination,Team-Based Game,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Deduction,Negotiation,Party Game,Science Fiction",
+    "min_players": 4,
+    "max_players": 8
+  },
+  {
+    "name": "Can't Stop",
+    "image": "https://cf.geekdo-images.com/nMitZr9Lu4Ux7LLqBy7Z8A__original/img/A_bSjGJJXDFfSocVclabxi8ArY8=/0x0/filters:format(png)/pic6875169.png",
+    "year": 1980,
+    "mechanics": "Dice Rolling,Push Your Luck,Race,Roll / Spin and Move,Track Movement",
+    "categories": "Dice",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Cards Against Humanity",
+    "image": "https://cf.geekdo-images.com/nYLrPiI9gnvlrwOrKQ4_CA__original/img/EgMpdhoG38LUTApk0kyFFsmoQPk=/0x0/filters:format(jpeg)/pic2909692.jpg",
+    "year": 2009,
+    "mechanics": "Hand Management,Player Judge,Simultaneous Action Selection",
+    "categories": "Card Game,Humor,Mature / Adult,Party Game,Print & Play",
+    "min_players": 4,
+    "max_players": 30
+  },
+  {
+    "name": "Cards Against Humanity: Fifth Expansion",
+    "image": "https://cf.geekdo-images.com/Sj2aqXHCgfIuC7Pn9yN2yQ__original/img/QHzk7zQsCf8GVXpCEIWVkI-Fe3M=/0x0/filters:format(jpeg)/pic2272832.jpg",
+    "year": 2014,
+    "mechanics": "Hand Management,Simultaneous Action Selection",
+    "categories": "Expansion for Base-game,Card Game,Mature / Adult",
+    "min_players": 4,
+    "max_players": 30
+  },
+  {
+    "name": "Cards Against Humanity: First Expansion",
+    "image": "https://cf.geekdo-images.com/v5bvwoj3d58t7Y6ZhogRqg__original/img/1frZh9RGQUM_BuwvXbzvWlp4v8E=/0x0/filters:format(png)/pic2006294.png",
+    "year": 2011,
+    "mechanics": "Hand Management,Simultaneous Action Selection",
+    "categories": "Expansion for Base-game,Card Game,Mature / Adult",
+    "min_players": 4,
+    "max_players": 30
+  },
+  {
+    "name": "Cards Against Humanity: Fourth Expansion",
+    "image": "https://cf.geekdo-images.com/ec-q1r12tVl3_gUiHcSWuw__original/img/qyWc-JynFxlmG0QUszIF2aYXXI8=/0x0/filters:format(jpeg)/pic7087704.jpg",
+    "year": 2013,
+    "mechanics": "Hand Management,Simultaneous Action Selection",
+    "categories": "Expansion for Base-game,Card Game,Mature / Adult",
+    "min_players": 4,
+    "max_players": 30
+  },
+  {
+    "name": "Cards Against Humanity: Saves America Pack",
+    "image": "https://cf.geekdo-images.com/Y23cJlUOLvZMaIi1q61prQ__original/img/bvQRINXhR3IgnukVzl1n0F1z4Dg=/0x0/filters:format(jpeg)/pic4315061.jpg",
+    "year": 2017,
+    "mechanics": "Hand Management,Simultaneous Action Selection",
+    "categories": "Expansion for Base-game,Card Game,Mature / Adult",
+    "min_players": 4,
+    "max_players": 30
+  },
+  {
+    "name": "Cards Against Humanity: Second Expansion",
+    "image": "https://cf.geekdo-images.com/QvT5bHh7wRrj53pe4Z8cEQ__original/img/WWvrzQGLF0EEJHKW1IB8YcYjOD4=/0x0/filters:format(jpeg)/pic1410357.jpg",
+    "year": 2012,
+    "mechanics": "Hand Management,Simultaneous Action Selection",
+    "categories": "Expansion for Base-game,Card Game,Mature / Adult",
+    "min_players": 4,
+    "max_players": 30
+  },
+  {
+    "name": "Cards Against Humanity: Third Expansion",
+    "image": "https://cf.geekdo-images.com/_dBuiqLnQJhmk4prWkz6mw__original/img/MxIYCOGNZaDnAf_dTH0BzJDKeCo=/0x0/filters:format(jpeg)/pic1612502.jpg",
+    "year": 2013,
+    "mechanics": "Hand Management,Simultaneous Action Selection",
+    "categories": "Expansion for Base-game,Card Game,Mature / Adult",
+    "min_players": 4,
+    "max_players": 30
+  },
+  {
+    "name": "The Castles of Burgundy: Special Edition",
+    "image": "https://cf.geekdo-images.com/JUrmY8GgFPQlENiPT7BGZw__original/img/whCMdZhta-uXHgNJfVnetnjZueU=/0x0/filters:format(jpeg)/pic6884563.jpg",
+    "year": 2023,
+    "mechanics": "Dice Rolling,End Game Bonuses,Grid Movement,Set Collection,Solo / Solitaire Game,Team-Based Game,Tile Placement",
+    "categories": "Dice,Medieval,Territory Building",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Century: Spice Road",
+    "image": "https://cf.geekdo-images.com/0_KEDk4lCvryf1Ju3YQJxA__original/img/zv58Iylm_N8nfVFgRkMVM0Q9Fh8=/0x0/filters:format(jpeg)/pic3339551.jpg",
+    "year": 2017,
+    "mechanics": "Action Retrieval,Auction: Dutch,Contracts,Deck, Bag, and Pool Building,End Game Bonuses,Hand Management,Increase Value of Unchosen Resources,Open Drafting,Set Collection,Variable Set-up",
+    "categories": "Card Game,Economic,Medieval",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Century: Spice Road \u00e2\u20ac\u201c Bonus Cards",
+    "image": "https://cf.geekdo-images.com/xfGN8FAaL3E4hcFR5NdL4A__original/img/acfm9qn6W6XrKRgH0keNC9DVvTI=/0x0/filters:format(jpeg)/pic3952466.jpg",
+    "year": 2017,
+    "mechanics": "Deck, Bag, and Pool Building,Hand Management,Set Collection",
+    "categories": "Card Game,Economic,Expansion for Base-game,Medieval",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Chess",
+    "image": "https://cf.geekdo-images.com/0_RWFMNapgr5yCrdhvGi_Q__original/img/c4SiusUQuh7uc0k6HDwIXYsEc8M=/0x0/filters:format(jpeg)/pic8785991.jpg",
+    "year": 1475,
+    "mechanics": "Grid Movement,Once-Per-Game Abilities,Pattern Movement,Square Grid,Static Capture,Sudden Death Ending",
+    "categories": "Abstract Strategy",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Chronicles of Crime: 2400",
+    "image": "https://cf.geekdo-images.com/BcxPqYR__rEx7FGmX4AfHQ__original/img/hkdtWfTrE5i8JHoZqEIkQeiKb2U=/0x0/filters:format(jpeg)/pic5240836.jpg",
+    "year": 2021,
+    "mechanics": "Cooperative Game,Scenario / Mission / Campaign Game,Storytelling,Variable Player Powers",
+    "categories": "Adventure,Deduction,Murder / Mystery,Science Fiction",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Citadels",
+    "image": "https://cf.geekdo-images.com/sHd0jkZZLDgixHjAXtn7kA__original/img/9n76iqzSN06hlbX4DuuPD6fSkHQ=/0x0/filters:format(jpeg)/pic3119514.jpg",
+    "year": 2016,
+    "mechanics": "Action Drafting,Closed Drafting,Income,Lose a Turn,Set Collection,Take That,Turn Order: Role Order,Variable Player Powers,Variable Set-up",
+    "categories": "Bluffing,Card Game,City Building,Medieval",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "The Climbers",
+    "image": "https://cf.geekdo-images.com/-jNNNZAQzbALy2jZfp77lg__original/img/5TN3j3AI2o56UAty5ekjkZrxork=/0x0/filters:format(jpeg)/pic3582920.jpg",
+    "year": 2008,
+    "mechanics": "Modular Board,Race,Three Dimensional Movement,Tile Placement",
+    "categories": "Abstract Strategy",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Codenames",
+    "image": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__original/img/Id-jjIer_61ZbvI2_RVRCeBZFY4=/0x0/filters:format(jpeg)/pic8907965.jpg",
+    "year": 2015,
+    "mechanics": "Communication Limits,Deduction,Memory,Race,Team-Based Game",
+    "categories": "Card Game,Deduction,Party Game,Spies / Secret Agents,Word Game",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "Codenames: Duet",
+    "image": "https://cf.geekdo-images.com/VG31TvBpKngZ8ztV-N4Dcg__original/img/w-FZ84fzPZSNCI1HtrsTOfLT2B4=/0x0/filters:format(png)/pic8911183.png",
+    "year": 2017,
+    "mechanics": "Communication Limits,Cooperative Game,Memory",
+    "categories": "Card Game,Deduction,Spies / Secret Agents,Word Game",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Codenames: Pictures",
+    "image": "https://cf.geekdo-images.com/OFSDgRR7lbFF0W3VP4mISw__original/img/c38ZwmumTOCA8rLQVKrrNz83RzU=/0x0/filters:format(png)/pic8911187.png",
+    "year": 2016,
+    "mechanics": "Communication Limits,Memory,Team-Based Game",
+    "categories": "Card Game,Deduction,Party Game,Spies / Secret Agents",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "Concordia",
+    "image": "https://cf.geekdo-images.com/CzwSm8i7tkLz6cBnrILZBg__original/img/BhJ3sB3uk-eSdR1iW4EP3cu0Wi0=/0x0/filters:format(jpeg)/pic3453267.jpg",
+    "year": 2013,
+    "mechanics": "Action Retrieval,Advantage Token,Auction: Dutch,Deck, Bag, and Pool Building,End Game Bonuses,Hand Management,Hidden Victory Points,Investment,Movement Points,Network and Route Building,Open Drafting,Point to Point Movement,Set Collection,Variable Set-up",
+    "categories": "Ancient,Economic,Nautical",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Concordia: Salsa",
+    "image": "https://cf.geekdo-images.com/-4HtbGtzFMC14laR8Azj9Q__original/img/HL81zyOsYN4MGnlYkXUxwp4nGso=/0x0/filters:format(jpeg)/pic3882304.jpg",
+    "year": 2015,
+    "mechanics": "Deck, Bag, and Pool Building,Hand Management,Open Drafting,Point to Point Movement,Variable Player Powers",
+    "categories": "Ancient,Expansion for Base-game",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Cosmic Encounter",
+    "image": "https://cf.geekdo-images.com/S8cE-Ld7XP5sVz-upKJ-Bg__original/img/c4ZrfOtpp6tDHLyMsKecc2ne370=/0x0/filters:format(jpeg)/pic1521633.jpg",
+    "year": 2008,
+    "mechanics": "Alliances,Card Play Conflict Resolution,Hand Management,Interrupts,Negotiation,Prisoner's Dilemma,Race,Simultaneous Action Selection,Take That,Trading,Variable Player Powers",
+    "categories": "Bluffing,Negotiation,Science Fiction,Space Exploration",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Cosmic Encounter: Cosmic Incursion",
+    "image": "https://cf.geekdo-images.com/hlQgyEHz9eINmiNuaG3WJQ__original/img/7kd2BDLJHBL1s1VBFoyvv7Zn2-s=/0x0/filters:format(jpeg)/pic657393.jpg",
+    "year": 2010,
+    "mechanics": "Hand Management,Team-Based Game,Variable Player Powers",
+    "categories": "Bluffing,Card Game,Expansion for Base-game,Negotiation,Science Fiction,Space Exploration",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Coup",
+    "image": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__original/img/ayAAWBK1rAEumARNmROsOtvqW-4=/0x0/filters:format(jpeg)/pic2016054.jpg",
+    "year": 2012,
+    "mechanics": "Hidden Roles,Memory,Player Elimination,Take That,Variable Player Powers",
+    "categories": "Bluffing,Card Game,Deduction,Party Game,Political",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "The Crew: Mission Deep Sea",
+    "image": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__original/img/jGWxczXC_VWZofeAmlO_DkB0hCI=/0x0/filters:format(jpeg)/pic5988903.jpg",
+    "year": 2021,
+    "mechanics": "Communication Limits,Cooperative Game,Deduction,Hand Management,Scenario / Mission / Campaign Game,Trick-taking",
+    "categories": "Adventure,Card Game,Mythology,Nautical",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Cribbage",
+    "image": "https://cf.geekdo-images.com/EHTu2qG_Nr52NrNMzv_bXw__original/img/xLP9Vul05Qx1wEK1meMKnJvwlqc=/0x0/filters:format(jpeg)/pic121093.jpg",
+    "year": 1630,
+    "mechanics": "Hand Management,Race,Score-and-Reset Game,Turn Order: Progressive",
+    "categories": "Card Game,Number",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Cthulhu: Death May Die",
+    "image": "https://cf.geekdo-images.com/e8D09pfFsUsoX1D81EeoZg__original/img/8_FKwPd8bBL3PFjef8Yjz_sFWSk=/0x0/filters:format(jpeg)/pic4705171.jpg",
+    "year": 2019,
+    "mechanics": "Action Points,Area Movement,Cooperative Game,Dice Rolling,Role Playing,Scenario / Mission / Campaign Game,Solo / Solitaire Game,Variable Player Powers",
+    "categories": "Fantasy,Fighting,Horror,Miniatures,Novel-based",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Cthulhu: Death May Die \u00e2\u20ac\u201c Fear of the Unknown",
+    "image": "https://cf.geekdo-images.com/asStsgtyfmFidfGwjrZv9A__original/img/OcWVltP0JuyjNaLLfd0dru16XtI=/0x0/filters:format(png)/pic7155574.png",
+    "year": 2024,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Scenario / Mission / Campaign Game,Solo / Solitaire Game,Variable Player Powers",
+    "categories": "Fantasy,Fighting,Horror,Miniatures,Novel-based",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Cthulhu: Death May Die \u00e2\u20ac\u201c Unknowable Box",
+    "image": "https://cf.geekdo-images.com/2pX0cQ3q9Wyy1cR9-Lg7dw__original/img/SkBeqDdJbIAJidLB2n0E6Qmchz0=/0x0/filters:format(png)/pic7491904.png",
+    "year": 2024,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Scenario / Mission / Campaign Game,Variable Player Powers",
+    "categories": "Fantasy,Fighting,Horror,Miniatures,Novel-based",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Dark Moon",
+    "image": "https://cf.geekdo-images.com/BhDoxSC8IqhbMRclci76gA__original/img/vv4Kc2-MElXZ9XOovyZNIK8Jlns=/0x0/filters:format(jpeg)/pic2320134.jpg",
+    "year": 2011,
+    "mechanics": "Dice Rolling,Role Playing,Team-Based Game,Traitor Game,Variable Player Powers",
+    "categories": "Bluffing,Deduction,Dice,Movies / TV / Radio theme,Print & Play,Science Fiction,Space Exploration,Spies / Secret Agents",
+    "min_players": 3,
+    "max_players": 7
+  },
+  {
+    "name": "Dead Sprint",
+    "image": "https://cf.geekdo-images.com/L03gkf-VngO1dx5obPEHCA__original/img/eGC5k-bmEyQf1jOmsE3UvU10aNU=/0x0/filters:format(jpeg)/pic4751397.jpg",
+    "year": 2019,
+    "mechanics": "Action Queue,Dice Rolling,Modular Board,Player Elimination,Tile Placement",
+    "categories": "Horror,Zombies",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Deception: Murder in Hong Kong",
+    "image": "https://cf.geekdo-images.com/1COY3oeK9aN2_XNimKaNww__original/img/ZzyzlO15ggCfkLg9ckeM4PWNePI=/0x0/filters:format(jpeg)/pic3033330.jpg",
+    "year": 2014,
+    "mechanics": "Communication Limits,Deduction,Events,Finale Ending,Hidden Roles,Storytelling,Team-Based Game,Traitor Game,Variable Set-up",
+    "categories": "Bluffing,Deduction,Murder / Mystery,Party Game",
+    "min_players": 4,
+    "max_players": 12
+  },
+  {
+    "name": "Deluxe Pass the Pigs",
+    "image": "https://cf.geekdo-images.com/oKlsL8P2EAG4YPQSBsoacg__original/img/CZJUvMY5fjDZhNKVol6y5xJzyE4=/0x0/filters:format(jpeg)/pic452739.jpg",
+    "year": 2004,
+    "mechanics": "Dice Rolling,Push Your Luck",
+    "categories": "Animals,Dice",
+    "min_players": 2,
+    "max_players": 10
+  },
+  {
+    "name": "Disney Villainous: The Worst Takes it All",
+    "image": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__original/img/XHykA7cqZ0F4tYiKXw095TvHRno=/0x0/filters:format(jpeg)/pic4216110.jpg",
+    "year": 2018,
+    "mechanics": "Hand Management,Take That,Variable Player Powers",
+    "categories": "Card Game,Fantasy,Medieval,Movies / TV / Radio theme,Mythology,Novel-based,Pirates",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Distilled",
+    "image": "https://cf.geekdo-images.com/8YPBUoAlAvGSfcRTxr7EZQ__original/img/OTf94SbWPGDsg5Oms3D8S4tDja8=/0x0/filters:format(png)/pic7104213.png",
+    "year": 2023,
+    "mechanics": "Hand Management,Income,Market,Set Collection,Turn Order: Progressive",
+    "categories": "Card Game,Economic,Industry / Manufacturing",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Distilled: Africa & Middle East Expansion",
+    "image": "https://cf.geekdo-images.com/SwUK0Xe9k7iH_8b07Yx-fQ__original/img/qkU8REbzz0g_hDR-fY-i9fya8UM=/0x0/filters:format(png)/pic7104218.png",
+    "year": 2023,
+    "mechanics": null,
+    "categories": "Expansion for Base-game",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Distilled: Cask Strength",
+    "image": "https://cf.geekdo-images.com/PsBwm6-vGZBhA8Jg33mNsA__original/img/j7LqucTRd5sC_zvpZt23mWlM8CM=/0x0/filters:format(png)/pic7942113.png",
+    "year": 2024,
+    "mechanics": "Market",
+    "categories": "Expansion for Base-game",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Distilled: Promo Pack 1",
+    "image": "https://cf.geekdo-images.com/g5DZ1TA1s9eyZDLuhQbS7w__original/img/xP6kQkVU0Bem72t6TTJG7qM19x4=/0x0/filters:format(jpeg)/pic7385844.jpg",
+    "year": 2023,
+    "mechanics": null,
+    "categories": "Expansion for Base-game",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Dixit",
+    "image": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__original/img/jt3kFCHJ3HJ2079dMLwipFZqdQg=/0x0/filters:format(jpeg)/pic6738336.jpg",
+    "year": 2008,
+    "mechanics": "Race,Singing,Storytelling,Targeted Clues,Voting",
+    "categories": "Card Game,Humor,Party Game",
+    "min_players": 3,
+    "max_players": 8
+  },
+  {
+    "name": "Dominion",
+    "image": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__original/img/96COuakNiLRrjDLc1sM4Zxsw4WE=/0x0/filters:format(jpeg)/pic394356.jpg",
+    "year": 2008,
+    "mechanics": "Deck, Bag, and Pool Building,Delayed Purchase,Hand Management,Open Drafting,Take That,Variable Set-up",
+    "categories": "Card Game,Medieval",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Dominion: Intrigue",
+    "image": "https://cf.geekdo-images.com/OGOmpi0GgwOwH2y28QgkuA__original/img/VHMKsFZvoK2KKGZiLyoKZb_YhNQ=/0x0/filters:format(jpeg)/pic460011.jpg",
+    "year": 2009,
+    "mechanics": "Deck, Bag, and Pool Building,Delayed Purchase,Hand Management,Open Drafting,Variable Set-up",
+    "categories": "Card Game,Medieval",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Dominion: Seaside",
+    "image": "https://cf.geekdo-images.com/n1_bOankhLYghTFscRAG8A__original/img/Ubjei_-JstZdPfaj542hkxeoHDk=/0x0/filters:format(jpeg)/pic543471.jpg",
+    "year": 2009,
+    "mechanics": "Deck, Bag, and Pool Building,Delayed Purchase,Hand Management,Open Drafting",
+    "categories": "Card Game,Expansion for Base-game,Medieval,Nautical",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Dominoes",
+    "image": "https://cf.geekdo-images.com/7YdY99fgAanc04jyhqQ66w__original/img/kGD-mE3oqtGiFU4OVic7pCZk-QI=/0x0/filters:format(jpeg)/pic90585.jpg",
+    "year": 1500,
+    "mechanics": "Matching,Pattern Building,Pattern Recognition,Team-Based Game,Tile Placement",
+    "categories": "Abstract Strategy,Game System",
+    "min_players": 2,
+    "max_players": 10
+  },
+  {
+    "name": "Don't Mess with Cthulhu Deluxe",
+    "image": "https://cf.geekdo-images.com/XT80HLRhvDdLhWvIcYlHcw__original/img/ytgGJ9tYD89L_WhfIfxNd-4HjVA=/0x0/filters:format(jpeg)/pic4125190.jpg",
+    "year": 2018,
+    "mechanics": "Team-Based Game,Traitor Game",
+    "categories": "Bluffing,Card Game,Deduction,Horror,Negotiation,Party Game",
+    "min_players": 4,
+    "max_players": 8
+  },
+  {
+    "name": "Donner Dinner Party",
+    "image": "https://cf.geekdo-images.com/fyoYHV4cmeBtZlo69KVaLQ__original/img/KIv-8cFHVpd0-J4bpXgzdyz6vTQ=/0x0/filters:format(png)/pic3796008.png",
+    "year": 2017,
+    "mechanics": "Player Elimination",
+    "categories": "Bluffing,Deduction,Party Game",
+    "min_players": 4,
+    "max_players": 10
+  },
+  {
+    "name": "DOS",
+    "image": "https://cf.geekdo-images.com/yglLYxKLFHdSVakjUaChpQ__original/img/Bwr7bM1OWDZ9_KJ4Z57UMpycznA=/0x0/filters:format(png)/pic4652900.png",
+    "year": 2018,
+    "mechanics": "Hand Management",
+    "categories": "Card Game,Number",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Dracula's Feast",
+    "image": "https://cf.geekdo-images.com/YYEfCeh-vy2DD6LeTWgcCQ__original/img/D4T_YztatEVpZQqDGT0geI1AsNc=/0x0/filters:format(jpeg)/pic4157021.jpg",
+    "year": 2017,
+    "mechanics": "Memory,Player Elimination,Role Playing,Variable Player Powers",
+    "categories": "Bluffing,Card Game,Deduction,Horror,Humor,Memory,Party Game",
+    "min_players": 4,
+    "max_players": 8
+  },
+  {
+    "name": "Dragonrealm",
+    "image": "https://cf.geekdo-images.com/izl-fQWG77J6GWcy7cAhKQ__original/img/Kp_jwnciILrbmDEiR5GnDfG8dKk=/0x0/filters:format(jpeg)/pic4781299.jpg",
+    "year": 2019,
+    "mechanics": "Area Majority / Influence,Dice Rolling,Hand Management,Open Drafting,Set Collection",
+    "categories": "Adventure,Card Game,Dice,Fantasy",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "The Duke",
+    "image": "https://cf.geekdo-images.com/dDFcB5lodNZxzxfWsTJtUg__original/img/bTgwyvsMbY9BvI-J7JHK6DrUpPw=/0x0/filters:format(jpeg)/pic1688903.jpg",
+    "year": 2013,
+    "mechanics": "Grid Movement,Pattern Movement,Square Grid,Tile Placement",
+    "categories": "Abstract Strategy,Medieval",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Escape from Elba",
+    "image": "https://cf.geekdo-images.com/MoSDObfFRC-wau8exMtGlA__original/img/vrc7P_fbYKgN-pR34k-8LWvIjg4=/0x0/filters:format(jpeg)/pic10544.jpg",
+    "year": 1999,
+    "mechanics": "Dice Rolling,Hand Management,Spelling",
+    "categories": "Fighting,Racing,Word Game",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Ethnos",
+    "image": "https://cf.geekdo-images.com/UIKUXkcnH3Bd4fjcPGINcA__original/img/IrqDqjjm1LY66Zkw7l4RwppaBBI=/0x0/filters:format(png)/pic3304124.png",
+    "year": 2017,
+    "mechanics": "Area Majority / Influence,Hand Management,Open Drafting,Push Your Luck,Set Collection",
+    "categories": "Fantasy",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Evil Dead 2: The Board Game",
+    "image": "https://cf.geekdo-images.com/CYBy4dFeNLVVYumKcSeufQ__original/img/yvSvlbgaBoVcgcqRtyAEUwQs7VI=/0x0/filters:format(jpeg)/pic6875081.jpg",
+    "year": 2020,
+    "mechanics": "Action Queue,Semi-Cooperative Game,Team-Based Game,Traitor Game",
+    "categories": "Exploration,Horror,Miniatures,Movies / TV / Radio theme,Science Fiction",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Exodus: Paris Nouveau",
+    "image": "https://cf.geekdo-images.com/2TyeUsSfx7mHV1dmyI6CxQ__original/img/UI4yh3LD89fFPKasofPECMPywnE=/0x0/filters:format(jpeg)/pic4191971.jpg",
+    "year": 2018,
+    "mechanics": "Simultaneous Action Selection,Team-Based Game,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Negotiation,Party Game,Science Fiction,Spies / Secret Agents",
+    "min_players": 4,
+    "max_players": 6
+  },
+  {
+    "name": "Exploding Kittens",
+    "image": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__original/img/0ciN1VZYifUd0qIDO0e8cGXmiss=/0x0/filters:format(png)/pic2691976.png",
+    "year": 2015,
+    "mechanics": "Hand Management,Hot Potato,Player Elimination,Push Your Luck,Set Collection,Take That",
+    "categories": "Animals,Card Game,Comic Book / Strip,Humor",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Exploding Kittens: NSFW Edition",
+    "image": "https://cf.geekdo-images.com/_9v_15rJjapltOr0I74uJQ__original/img/5-sylqMMDS3r8RelWDrcNQJiUSE=/0x0/filters:format(png)/pic9005066.png",
+    "year": 2015,
+    "mechanics": "Hand Management,Player Elimination,Push Your Luck,Set Collection,Take That",
+    "categories": "Animals,Card Game,Comic Book / Strip,Humor,Mature / Adult",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Fall of Rome",
+    "image": "https://cf.geekdo-images.com/eGXgHOp40KYVqUGoSJ09bw__original/img/V17DBpCDqoRpLPwa3jZNGNqwvm8=/0x0/filters:format(jpeg)/pic8031112.jpg",
+    "year": 2018,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Events,Hand Management,Point to Point Movement,Set Collection,Solo / Solitaire Game,Variable Player Powers",
+    "categories": "Ancient",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Feed the Kraken",
+    "image": "https://cf.geekdo-images.com/1I9spdDMuRzgM4EVV6BRiQ__original/img/ad-NSXRHuJQSGxMN03ib4EaRYe0=/0x0/filters:format(jpeg)/pic8775698.jpg",
+    "year": 2022,
+    "mechanics": "Acting,Betting and Bluffing,Grid Movement,Hidden Roles,Player Elimination,Role Playing,Roles with Asymmetric Information,Team-Based Game,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Deduction,Fantasy,Nautical,Party Game,Pirates",
+    "min_players": 5,
+    "max_players": 11
+  },
+  {
+    "name": "Find the Pickle",
+    "image": "https://cf.geekdo-images.com/KeoyJLLPaxjUKVcA8wkaqQ__original/img/pHNHCqWAK-vHyxxxZBDrFJ7o5rM=/0x0/filters:format(jpeg)/pic7666151.jpg",
+    "year": 2018,
+    "mechanics": "Acting,Hand Management,Memory,Push Your Luck",
+    "categories": "Animals,Bluffing,Card Game,Deduction,Humor,Memory,Party Game,Print & Play",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Flash Point: Fire Rescue",
+    "image": "https://cf.geekdo-images.com/v6bTbxeprDFj1nN4AenvjA__original/img/ri91i22ujLCZqxXKhFIdVDPGe8Y=/0x0/filters:format(jpeg)/pic1129370.jpg",
+    "year": 2011,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Grid Movement,Pick-up and Deliver,Simulation,Solo / Solitaire Game,Square Grid,Variable Player Powers",
+    "categories": "Adventure",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Flash Point: Fire Rescue \u00e2\u20ac\u201c Tragic Events",
+    "image": "https://cf.geekdo-images.com/kueIlp5P4NWbBgTcVa4q8A__original/img/dX1WQ1ndSRs_SQsJt1aiaRxHKmw=/0x0/filters:format(jpeg)/pic3674905.jpg",
+    "year": 2017,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Grid Movement,Pick-up and Deliver,Simulation,Variable Player Powers",
+    "categories": "Expansion for Base-game,Adventure",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Flash Point: Fire Rescue \u00e2\u20ac\u201c Veteran and Rescue Dog",
+    "image": "https://cf.geekdo-images.com/WFttYvKK2KCfJ0hb5BxIkw__original/img/JIR7OkLOZ8-iHYeE8PlAWXTusMY=/0x0/filters:format(png)/pic1861138.png",
+    "year": 2013,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Grid Movement,Simulation,Variable Player Powers",
+    "categories": "Expansion for Base-game,Adventure",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Forbidden Desert",
+    "image": "https://cf.geekdo-images.com/OU26qQZoHJodxSFKiR5IzA__original/img/8smpJMuHROyrbu8FP-EOLXjEi0w=/0x0/filters:format(jpeg)/pic1528722.jpg",
+    "year": 2013,
+    "mechanics": "Action Points,Bias,Cooperative Game,Grid Movement,Hand Management,Map Reduction,Modular Board,Pick-up and Deliver,Solo / Solitaire Game,Square Grid,Tile Placement,Variable Player Powers",
+    "categories": "Adventure,Fantasy,Science Fiction",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Forbidden Island",
+    "image": "https://cf.geekdo-images.com/JgAkEBUaiHOsOS94iRMs2w__original/img/H5d4I5z_HSpPEu7EAl0DqLt9_pM=/0x0/filters:format(jpeg)/pic646458.jpg",
+    "year": 2010,
+    "mechanics": "Action Points,Cooperative Game,Events,Grid Movement,Hand Management,Map Reduction,Modular Board,Pick-up and Deliver,Set Collection,Solo / Solitaire Game,Square Grid,Tile Placement,Variable Player Powers",
+    "categories": "Adventure,Fantasy,Science Fiction",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Forbidden Jungle",
+    "image": "https://cf.geekdo-images.com/mF_cPPO9WU4DaYGJCzEw4g__original/img/EaSAcvZsuCdd4lXw4DBYWM_D9TQ=/0x0/filters:format(jpeg)/pic7594347.jpg",
+    "year": 2023,
+    "mechanics": "Action Points,Cooperative Game,Grid Movement,Hand Management,Map Reduction,Modular Board,Set Collection,Solo / Solitaire Game,Tile Placement,Variable Player Powers",
+    "categories": "Adventure,Fantasy,Science Fiction",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Forbidden Sky",
+    "image": "https://cf.geekdo-images.com/DkKz70oUiLhhGLSntEaOTw__original/img/aMR_0OJ0hb4JfWQQyaSNjkmTEC4=/0x0/filters:format(jpeg)/pic4177924.jpg",
+    "year": 2018,
+    "mechanics": "Action Points,Cooperative Game,Grid Coverage,Grid Movement,Hand Management,Map Reduction,Modular Board,Pick-up and Deliver,Set Collection,Solo / Solitaire Game,Square Grid,Tile Placement,Variable Player Powers",
+    "categories": "Adventure,Electronic,Fantasy,Science Fiction",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "A Game of Thrones: Hand of the King",
+    "image": "https://cf.geekdo-images.com/eKmDyXnsFmnzF5cuv32hjA__original/img/KfNO0NfiugWpxMnoruB2Z1W2w-g=/0x0/filters:format(jpeg)/pic3122395.jpg",
+    "year": 2016,
+    "mechanics": "Grid Movement,Open Drafting,Set Collection",
+    "categories": "Abstract Strategy,Card Game,Fantasy",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "The Gang",
+    "image": "https://cf.geekdo-images.com/ydwU0FMlRVa6wt8tOu1tgg__original/img/RT9ajRhK-eHlBJgsksL9rJQHIuk=/0x0/filters:format(jpeg)/pic7962719.jpg",
+    "year": 2024,
+    "mechanics": "Communication Limits,Cooperative Game,Predictive Bid",
+    "categories": "Card Game,Party Game",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Ghost Blitz Junior",
+    "image": "https://cf.geekdo-images.com/uZ22xeX-BaAi48tlWei5pA__original/img/njwvFcwICqoevQL1HWmb5knmV1Q=/0x0/filters:format(jpeg)/pic3944113.jpg",
+    "year": 2018,
+    "mechanics": "Pattern Recognition",
+    "categories": "Action / Dexterity,Card Game,Children's Game,Real-time",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Gizmos",
+    "image": "https://cf.geekdo-images.com/zin82Hg4MXck86t8fzbsdA__original/img/_S-XINN0voB1OzExPPgePrOWurM=/0x0/filters:format(png)/pic4169718.png",
+    "year": 2018,
+    "mechanics": "Action Queue,Contracts,Open Drafting,Race",
+    "categories": "Card Game,Science Fiction",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Gizmos: Lost Designs Promo Set",
+    "image": "https://cf.geekdo-images.com/JQK6xArTccX6ubjxewZNXQ__original/img/l05ZFu0Nb08JtPjQTaS73sVEIR0=/0x0/filters:format(jpeg)/pic8945476.jpg",
+    "year": 2018,
+    "mechanics": "Open Drafting",
+    "categories": "Card Game,Expansion for Base-game,Science Fiction",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "The Great Split",
+    "image": "https://cf.geekdo-images.com/pPXbuNKh5TPSRTwAvwuTpw__original/img/3StIG3EC2vhApAP8d_tKH22eIBY=/0x0/filters:format(jpeg)/pic6971167.jpg",
+    "year": 2022,
+    "mechanics": "Closed Drafting,I Cut, You Choose,Neighbor Scope,Score-and-Reset Game,Simultaneous Action Selection,Tech Trees / Tech Tracks,Variable Set-up",
+    "categories": "Card Game",
+    "min_players": 2,
+    "max_players": 7
+  },
+  {
+    "name": "Great Western Trail: Second Edition",
+    "image": "https://cf.geekdo-images.com/gDn7AhrDlmfCLSz9ZqoNFQ__original/img/yecB1xO32nnjBAyskVOTq9LBuLo=/0x0/filters:format(jpeg)/pic5988511.jpg",
+    "year": 2021,
+    "mechanics": "Deck, Bag, and Pool Building,Hand Management,Ownership,Set Collection,Solo / Solitaire Game,Tags,Track Movement,Variable Set-up",
+    "categories": "American West,Animals,Economic",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Guess Who? Extra",
+    "image": "https://cf.geekdo-images.com/Axurh0JnwdFwp6ZjHOp3hw__original/img/44MvQfJRW88bV80LpaeLBR82v4g=/0x0/filters:format(jpeg)/pic410579.jpg",
+    "year": 2008,
+    "mechanics": "Memory",
+    "categories": "Children's Game,Deduction,Electronic,Memory",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Hail Hydra",
+    "image": "https://cf.geekdo-images.com/vqVPJtDgFGrU4UUpygn19w__original/img/CpQ1oEq5bnbAf0sdsCMD3u67SbI=/0x0/filters:format(jpeg)/pic4233915.jpg",
+    "year": 2018,
+    "mechanics": "Hand Management,Hidden Roles,Simultaneous Action Selection,Traitor Game,Variable Player Powers",
+    "categories": "Comic Book / Strip,Deduction,Party Game,Spies / Secret Agents",
+    "min_players": 5,
+    "max_players": 8
+  },
+  {
+    "name": "Hanabi Deluxe II",
+    "image": "https://cf.geekdo-images.com/WRSzi6JEa6aLxsia5yGO7Q__original/img/iAECMV666CCoSrADTQx0Afy1YoY=/0x0/filters:format(jpeg)/pic4578820.jpg",
+    "year": 2019,
+    "mechanics": "Cooperative Game,Hand Management,Memory,Set Collection",
+    "categories": "Card Game,Deduction,Memory",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "How to Host a Murder: The Chicago Caper",
+    "image": "https://cf.geekdo-images.com/1sUadM5puF8NlE_9fHiB-w__original/img/bXcwiBMEdD4vBb4TK29EHNCTId0=/0x0/filters:format(jpeg)/pic82070.jpg",
+    "year": 1985,
+    "mechanics": "Role Playing",
+    "categories": "Deduction,Mafia,Murder / Mystery,Party Game",
+    "min_players": 8,
+    "max_players": 8
+  },
+  {
+    "name": "IOTA",
+    "image": "https://cf.geekdo-images.com/CKh-OlKYubIAq7SbOmkd8A__original/img/u3aGj4nVLurQ6F2-ePkh462xvFY=/0x0/filters:format(jpeg)/pic1337203.jpg",
+    "year": 2012,
+    "mechanics": "Pattern Building,Pattern Recognition,Tile Placement",
+    "categories": "Abstract Strategy,Card Game",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Istanbul: The Dice Game",
+    "image": "https://cf.geekdo-images.com/1Plr8IRp0aXsfWOslhAgZQ__original/img/obry31vcOZx4Fg_bNFa_6mcJgRE=/0x0/filters:format(jpeg)/pic4017301.jpg",
+    "year": 2017,
+    "mechanics": "Action Points,Dice Rolling,Set Collection",
+    "categories": "Dice",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Joking Hazard",
+    "image": "https://cf.geekdo-images.com/ohrUtQ0FGHPSFxfSX2Ltmg__original/img/ksIb5Fgrn9Tka1FGVnL8iMlGAjA=/0x0/filters:format(png)/pic6411897.png",
+    "year": 2016,
+    "mechanics": "Hand Management,Player Judge,Simultaneous Action Selection",
+    "categories": "Card Game,Comic Book / Strip,Humor,Mature / Adult,Party Game",
+    "min_players": 3,
+    "max_players": 10
+  },
+  {
+    "name": "Just One",
+    "image": "https://cf.geekdo-images.com/74haNunMBn85beBi-yIKwA__original/img/hA22qL6nZxchA8FMTIfhLMcI53I=/0x0/filters:format(png)/pic8669313.png",
+    "year": 2018,
+    "mechanics": "Communication Limits,Cooperative Game,Deduction,Score-and-Reset Game",
+    "categories": "Deduction,Party Game,Word Game",
+    "min_players": 3,
+    "max_players": 7
+  },
+  {
+    "name": "Karuba",
+    "image": "https://cf.geekdo-images.com/hhV3JiYZUHEi_glLhC0v8w__original/img/CJ-VpizVCicjpKS6Gs5hy9E74LQ=/0x0/filters:format(jpeg)/pic2727088.jpg",
+    "year": 2015,
+    "mechanics": "Bingo,Connections,Grid Movement,Network and Route Building,Simultaneous Action Selection,Tile Placement",
+    "categories": "Exploration,Puzzle",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Kill Doctor Lucky",
+    "image": "https://cf.geekdo-images.com/HzSvdAtAiktVmdTfDEIayA__original/img/hdvDZLMGdx5EDOQFlKj8GcZkTp8=/0x0/filters:format(jpeg)/pic2923257.jpg",
+    "year": 1996,
+    "mechanics": "Hand Management,Line of Sight,Open Drafting,Point to Point Movement",
+    "categories": "Humor,Murder / Mystery",
+    "min_players": 3,
+    "max_players": 8
+  },
+  {
+    "name": "Labyrinth",
+    "image": "https://cf.geekdo-images.com/qpL225YNN5iKRPotB7Q7MA__original/img/5ZGo501PquASeGxpQLBIglcVSYs=/0x0/filters:format(jpeg)/pic6173371.jpg",
+    "year": 1986,
+    "mechanics": "Map Deformation,Modular Board,Network and Route Building,Point to Point Movement,Slide / Push,Square Grid",
+    "categories": "Children's Game,Maze,Puzzle",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "The Lady and the Tiger",
+    "image": "https://cf.geekdo-images.com/qdKy1hoBmVj6PE6YHu-jaQ__original/img/zyVOKvCTMZ1jmzKatSXm0RoxlWY=/0x0/filters:format(jpeg)/pic4088921.jpg",
+    "year": 2017,
+    "mechanics": "Auction / Bidding,Open Drafting,Set Collection",
+    "categories": "Bluffing,Card Game,Deduction,Maze,Print & Play,Puzzle",
+    "min_players": 1,
+    "max_players": 6
+  },
+  {
+    "name": "LCR",
+    "image": "https://cf.geekdo-images.com/8rxCRziKeKX4CA6ZfgjuSA__original/img/AEZF9UPbHeerME1njPiLkB7JQvg=/0x0/filters:format(jpeg)/pic2371259.jpg",
+    "year": 1983,
+    "mechanics": "Dice Rolling",
+    "categories": "Dice",
+    "min_players": 3,
+    "max_players": 12
+  },
+  {
+    "name": "Letter Jam",
+    "image": "https://cf.geekdo-images.com/kBZGJlIqir1I_EVCr2nDbg__original/img/lJRGF7RDvRfo3azopO3tryB6IcI=/0x0/filters:format(jpeg)/pic4853794.jpg",
+    "year": 2019,
+    "mechanics": "Communication Limits,Cooperative Game,Spelling",
+    "categories": "Card Game,Deduction,Party Game,Word Game",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Line Up",
+    "image": "https://cf.geekdo-images.com/2-hRXaQ12vUJfsNlHqf7eQ__original/img/L-nAvxXMTzTQ7rK1MkjrX6KqNTE=/0x0/filters:format(png)/pic1017570.png",
+    "year": 0,
+    "mechanics": "Tile Placement",
+    "categories": "Abstract Strategy",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Long Shot: The Dice Game",
+    "image": "https://cf.geekdo-images.com/j9RO81ihYw0_oPj6iqV_bA__original/img/-jPNsFg5d9uA7D4WGDIP3TNLHX4=/0x0/filters:format(jpeg)/pic6682376.jpg",
+    "year": 2022,
+    "mechanics": "Betting and Bluffing,Bids As Wagers,Bingo,Dice Rolling,End Game Bonuses,Paper-and-Pencil,Solo / Solitaire Game,Victory Points as a Resource",
+    "categories": "Dice,Racing,Sports",
+    "min_players": 1,
+    "max_players": 8
+  },
+  {
+    "name": "Love Letter",
+    "image": "https://cf.geekdo-images.com/T1ltXwapFUtghS9A7_tf4g__original/img/xIAzJY7rl-mtPStRZSqnTVsAr8Y=/0x0/filters:format(jpeg)/pic1401448.jpg",
+    "year": 2012,
+    "mechanics": "Deduction,Hand Management,Player Elimination,Score-and-Reset Game,Take That",
+    "categories": "Card Game,Deduction,Renaissance",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Mad Gab Card Game",
+    "image": "https://cf.geekdo-images.com/lHrnsQECsHAKsdTRX3pugg__original/img/i0BXXQ0T4u6eYUQkfyzd_e1eFjw=/0x0/filters:format(jpeg)/pic195747.jpg",
+    "year": 2000,
+    "mechanics": "Team-Based Game",
+    "categories": "Card Game,Puzzle,Word Game",
+    "min_players": 2,
+    "max_players": 10
+  },
+  {
+    "name": "Mahjong",
+    "image": "https://cf.geekdo-images.com/R2R8UHcaRNJwaCJq8PJGFQ__original/img/qjjJqaGaMogvjhygppEy7Yg5p3E=/0x0/filters:format(jpeg)/pic43709.jpg",
+    "year": 1850,
+    "mechanics": "Hand Management,Set Collection",
+    "categories": "Abstract Strategy",
+    "min_players": 3,
+    "max_players": 4
+  },
+  {
+    "name": "The Manhattan Project 2: Minutes to Midnight",
+    "image": "https://cf.geekdo-images.com/jpc4v0YiLN7dWl9r_83hew__original/img/6VVYWX7m9UBzf4DFPq9tK9oNrQ4=/0x0/filters:format(jpeg)/pic3519889.jpg",
+    "year": 2018,
+    "mechanics": "Area Majority / Influence,Hand Management,Secret Unit Deployment,Take That,Worker Placement,Worker Placement, Different Worker Types",
+    "categories": "Economic,Industry / Manufacturing,Modern Warfare,Spies / Secret Agents",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Medium",
+    "image": "https://cf.geekdo-images.com/gaiG9Iv8S3G6ppC5AKlNIQ__original/img/Qrleq5aHqrsQEcNKin1FYtgp6-E=/0x0/filters:format(png)/pic4912833.png",
+    "year": 2019,
+    "mechanics": "Communication Limits,Targeted Clues,Team-Based Game",
+    "categories": "Card Game,Party Game,Print & Play,Word Game",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "Medium: Second Sight",
+    "image": "https://cf.geekdo-images.com/8o15oslj8srYlWPCKMoGDg__original/img/aBlU-FsGuT9-UhhBV2eD-zK8v38=/0x0/filters:format(png)/pic5631628.png",
+    "year": 2019,
+    "mechanics": "Team-Based Game",
+    "categories": "Card Game,Expansion for Base-game,Party Game,Word Game",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "Men Are from Mars, Women Are from Venus",
+    "image": "https://cf.geekdo-images.com/qWeHujDQE-4e3kuOCxukIA__original/img/Jru6GJ7ZJnriEMNm0PxVVF0N4O8=/0x0/filters:format(jpeg)/pic450514.jpg",
+    "year": 1998,
+    "mechanics": null,
+    "categories": "Party Game",
+    "min_players": 4,
+    "max_players": 0
+  },
+  {
+    "name": "Mexican Train",
+    "image": "https://cf.geekdo-images.com/VFt5NUiI65V-pYP-e7uNeg__original/img/u5lKg9Z14NFo4no6BeWNaP1MjZA=/0x0/filters:format(jpeg)/pic117397.jpg",
+    "year": 1994,
+    "mechanics": "Tile Placement",
+    "categories": "Abstract Strategy,Trains",
+    "min_players": 1,
+    "max_players": 8
+  },
+  {
+    "name": "Monopoly",
+    "image": "https://cf.geekdo-images.com/9nGoBZ0MRbi6rdH47sj2Qg__original/img/bA8irydTCNlE38QSzM9EhcUIuNU=/0x0/filters:format(jpeg)/pic5786795.jpg",
+    "year": 1935,
+    "mechanics": "Auction / Bidding,Auction: English,Income,Loans,Lose a Turn,Ownership,Player Elimination,Roll / Spin and Move,Set Collection,Track Movement,Trading",
+    "categories": "Economic",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "Ms. Monopoly",
+    "image": "https://cf.geekdo-images.com/jWWXFQiOhw3Ks4BBL28vqQ__original/img/VksgKTKfm45NpYL9F4gJ6ZxSIlI=/0x0/filters:format(jpeg)/pic5221909.jpg",
+    "year": 2019,
+    "mechanics": "Income,Ownership",
+    "categories": "Economic",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Murder Mystery Party: Murder at Mardi Gras",
+    "image": "https://cf.geekdo-images.com/gC2jWXz6JlI8CRPCZmp1qA__original/img/FUW3hZDSvUOPHSt-RQKIGmjtt6E=/0x0/filters:format(jpeg)/pic8921580.jpg",
+    "year": 2005,
+    "mechanics": "Acting",
+    "categories": "Deduction,Murder / Mystery,Party Game",
+    "min_players": 8,
+    "max_players": 10
+  },
+  {
+    "name": "My City: Roll & Build",
+    "image": "https://cf.geekdo-images.com/U6Pg643_JE-D1vkxl4GF2Q__original/img/1SkjRuNeQdnUP_JIJsbG2vhFjtU=/0x0/filters:format(jpeg)/pic7233521.jpg",
+    "year": 2022,
+    "mechanics": "Bingo,Dice Rolling,Grid Coverage,Line Drawing,Paper-and-Pencil,Scenario / Mission / Campaign Game,Simultaneous Action Selection,Solo / Solitaire Game",
+    "categories": "City Building,Dice",
+    "min_players": 1,
+    "max_players": 6
+  },
+  {
+    "name": "My Farm Shop",
+    "image": "https://cf.geekdo-images.com/gc7UdItE2rE22W3RyMYr9A__original/img/nCru__DfDClROU0JCCgcu-9cEdo=/0x0/filters:format(jpeg)/pic5242786.jpg",
+    "year": 2020,
+    "mechanics": "Dice Rolling,Random Production",
+    "categories": "Farming",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Mysterium",
+    "image": "https://cf.geekdo-images.com/1nQ3ZKudtDeAP7IiKE-kNg__original/img/6igmXolQesapNU9yEnexip6m9B8=/0x0/filters:format(jpeg)/pic8625343.jpg",
+    "year": 2015,
+    "mechanics": "Communication Limits,Cooperative Game,Deduction,Finale Ending,Hand Management,Pattern Recognition,Real-Time,Storytelling,Voting",
+    "categories": "Deduction,Murder / Mystery,Party Game,Real-time",
+    "min_players": 2,
+    "max_players": 7
+  },
+  {
+    "name": "Mysterium Park",
+    "image": "https://cf.geekdo-images.com/U2CYPYgIEC1cLF45Rh0UGw__original/img/472oJ1mqGHWxFxuOsnXFiZBshUc=/0x0/filters:format(jpeg)/pic5581038.jpg",
+    "year": 2020,
+    "mechanics": "Communication Limits,Cooperative Game,Pattern Recognition,Roles with Asymmetric Information,Storytelling",
+    "categories": "Deduction,Murder / Mystery,Party Game",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Numbsters",
+    "image": "https://cf.geekdo-images.com/u1ojDWlwQL_QZRWXlHPg9w__original/img/OXV2lcYsJ6GPhmlcr4D5RAF1G_4=/0x0/filters:format(png)/pic7217616.png",
+    "year": 2023,
+    "mechanics": "Hand Management,Multi-Use Cards,Ordering,Solo / Solitaire Game",
+    "categories": "Card Game,Number,Print & Play",
+    "min_players": 1,
+    "max_players": 1
+  },
+  {
+    "name": "One Night Ultimate Alien",
+    "image": "https://cf.geekdo-images.com/sFoWkWzwAWoMoTuldfoEaw__original/img/-9HWtiGbViFzK77aLThULRXpBmM=/0x0/filters:format(jpeg)/pic3493866.jpg",
+    "year": 2017,
+    "mechanics": "Hidden Roles,Role Playing,Roles with Asymmetric Information,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Horror,Party Game",
+    "min_players": 4,
+    "max_players": 10
+  },
+  {
+    "name": "One Night Ultimate Vampire",
+    "image": "https://cf.geekdo-images.com/aQUo9__DzqLpb4WldWMw0g__original/img/twJfMEHvgLKihXGkeoOEjjwDVy8=/0x0/filters:format(png)/pic2604284.png",
+    "year": 2016,
+    "mechanics": "Hidden Roles,Role Playing,Roles with Asymmetric Information,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Horror,Party Game",
+    "min_players": 3,
+    "max_players": 10
+  },
+  {
+    "name": "One Night Ultimate Werewolf",
+    "image": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__original/img/eOxUlbCuix0lOjuyBYpjtIXVihc=/0x0/filters:format(png)/pic8783294.png",
+    "year": 2014,
+    "mechanics": "Hidden Roles,Role Playing,Roles with Asymmetric Information,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Horror,Party Game",
+    "min_players": 3,
+    "max_players": 10
+  },
+  {
+    "name": "Pandemic",
+    "image": "https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__original/img/IsrvRLpUV1TEyZsO5rC-btXaPz0=/0x0/filters:format(jpeg)/pic1534148.jpg",
+    "year": 2008,
+    "mechanics": "Action Points,Chaining,Contracts,Cooperative Game,Events,Hand Management,Multi-Use Cards,Point to Point Movement,Set Collection,Simulation,Tags,Trading,Variable Player Powers,Variable Set-up",
+    "categories": "Medical,Travel",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Pandemic: On the Brink",
+    "image": "https://cf.geekdo-images.com/MOsfIJrEqkGMUlo09TL3rw__original/img/cJ2kOhpNeVakyUn4SfzD8kwO6n8=/0x0/filters:format(jpeg)/pic7014070.jpg",
+    "year": 2009,
+    "mechanics": "Action Points,Cooperative Game,Hand Management,Hidden Movement,Point to Point Movement,Secret Unit Deployment,Set Collection,Tags,Team-Based Game,Trading,Variable Player Powers",
+    "categories": "Expansion for Base-game,Environmental,Medical,Science Fiction",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "The Perfect Moment",
+    "image": "https://cf.geekdo-images.com/w1ywtY5sHRNv1ajPJZmwJg__original/img/xrVwcSn4fhcDrkEfoySphqQfQ1I=/0x0/filters:format(png)/pic5673256.png",
+    "year": 2019,
+    "mechanics": "Hand Management,Set Collection,Solo / Solitaire Game,Variable Player Powers",
+    "categories": "Card Game,Print & Play,Science Fiction,Travel",
+    "min_players": 1,
+    "max_players": 2
+  },
+  {
+    "name": "Phase 10",
+    "image": "https://cf.geekdo-images.com/jvHGs95ShI8VEhDBdxKs6w__original/img/xzQGx7DR_4w0co_tte0KhCqZqcA=/0x0/filters:format(png)/pic7621070.png",
+    "year": 1982,
+    "mechanics": "Melding and Splaying,Set Collection",
+    "categories": "Card Game",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Pictionary Card Game",
+    "image": "https://cf.geekdo-images.com/HjIdXLuB5btRLk4OFgtnMg__original/img/BrN78eQZc3xusCZZW-uRENdn_Wg=/0x0/filters:format(jpeg)/pic1117436.jpg",
+    "year": 2009,
+    "mechanics": "Pattern Recognition",
+    "categories": "Card Game",
+    "min_players": 4,
+    "max_players": 8
+  },
+  {
+    "name": "Pictureka! Flipper",
+    "image": "https://cf.geekdo-images.com/jqT2j0-07lzcOcx5ZSKhUQ__original/img/FJdGpbNibtxjfFHd7nIHlo1y4Zs=/0x0/filters:format(jpeg)/pic503084.jpg",
+    "year": 2009,
+    "mechanics": null,
+    "categories": "Party Game,Puzzle",
+    "min_players": 2,
+    "max_players": 10
+  },
+  {
+    "name": "Pixies",
+    "image": "https://cf.geekdo-images.com/HzOXZ-dmxkD0ZJoHF49_vA__original/img/kGlcHoV6DViw14Nxo8_QydXl1RU=/0x0/filters:format(jpeg)/pic7975645.jpg",
+    "year": 2024,
+    "mechanics": "Connections,Open Drafting,Score-and-Reset Game,Set Collection",
+    "categories": "Animals,Card Game,Number",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "The Quacks of Quedlinburg: MegaBox",
+    "image": "https://cf.geekdo-images.com/Yqr5mZOe9juq_6q_3_69Gg__original/img/CJLrt1oXdGQUw7vhExzzD-cGImA=/0x0/filters:format(png)/pic6859158.png",
+    "year": 2021,
+    "mechanics": "Catch the Leader,Deck, Bag, and Pool Building,Dice Rolling,Push Your Luck",
+    "categories": "Medieval",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Qwirkle",
+    "image": "https://cf.geekdo-images.com/k7zHj8j_a6uUAtXUt5Fvuw__original/img/FNi6yap-UmVKX8X6rj0A_YW2q8Y=/0x0/filters:format(jpeg)/pic309353.jpg",
+    "year": 2006,
+    "mechanics": "Hand Management,Pattern Building,Square Grid,Tile Placement",
+    "categories": "Abstract Strategy",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Ravine",
+    "image": "https://cf.geekdo-images.com/ENkjxYUIofE6rGl2iT7jvA__original/img/0cmGYJIs8qO9hm_6OVaqW7NYptc=/0x0/filters:format(jpeg)/pic8282668.jpg",
+    "year": 2017,
+    "mechanics": "Cooperative Game,Player Elimination,Push Your Luck,Trading",
+    "categories": "Card Game,Party Game",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "The Resistance: Avalon",
+    "image": "https://cf.geekdo-images.com/LPa6rsGcv8S0-OeNjCOAEQ__original/img/AF8HHaIad1re-eg3kd9mlm2j_ss=/0x0/filters:format(jpeg)/pic1398895.jpg",
+    "year": 2012,
+    "mechanics": "Finale Ending,Hidden Roles,Roles with Asymmetric Information,Simultaneous Action Selection,Team-Based Game,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Fantasy,Medieval,Negotiation,Party Game,Spies / Secret Agents",
+    "min_players": 5,
+    "max_players": 10
+  },
+  {
+    "name": "Roll Through the Ages: The Bronze Age",
+    "image": "https://cf.geekdo-images.com/VoLyy7ScO6aAU9Neo7KCiA__original/img/Va3l1ZkSn20zIMRt4-xpglPRmy0=/0x0/filters:format(jpeg)/pic986758.jpg",
+    "year": 2008,
+    "mechanics": "Contracts,Dice Rolling,Die Icon Resolution,Events,Paper-and-Pencil,Push Your Luck,Re-rolling and Locking,Solo / Solitaire Game",
+    "categories": "Ancient,City Building,Civilization,Dice",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Royalty",
+    "image": "https://cf.geekdo-images.com/L3WwMTlzx5eGJmAFYVfgFA__original/img/s_YD-dlG1RIg8uq0_HrfN-hVKGc=/0x0/filters:format(jpeg)/pic73038.jpg",
+    "year": 1959,
+    "mechanics": "Hand Management,Set Collection,Team-Based Game",
+    "categories": "Card Game,Word Game",
+    "min_players": 1,
+    "max_players": 6
+  },
+  {
+    "name": "Rummikub",
+    "image": "https://cf.geekdo-images.com/LeaLDlTTmeN639MfuflcMw__original/img/fusGQFpm4srwqhM8CDlEDzh0NyQ=/0x0/filters:format(jpeg)/pic2286966.jpg",
+    "year": 1977,
+    "mechanics": "Set Collection,Tile Placement",
+    "categories": "Abstract Strategy,Card Game,Number",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Saboteur",
+    "image": "https://cf.geekdo-images.com/0vJwP6NGa7GHPZKC3gplUw__original/img/TJDCd-PYySXmhQn-LC-y88JPA7U=/0x0/filters:format(jpeg)/pic3989824.jpg",
+    "year": 2004,
+    "mechanics": "Hand Management,Hidden Roles,Hidden Victory Points,Map Addition,Network and Route Building,Score-and-Reset Game,Take That,Traitor Game",
+    "categories": "Bluffing,Card Game,Deduction,Exploration,Fantasy,Party Game",
+    "min_players": 2,
+    "max_players": 12
+  },
+  {
+    "name": "Saboteur 2 (expansion-only editions)",
+    "image": "https://cf.geekdo-images.com/VsSFKeeTlPR2Ixn9pT7ktA__original/img/RCetvrLHyrW7gmaozZryy97N56I=/0x0/filters:format(png)/pic4919882.png",
+    "year": 2011,
+    "mechanics": "Hand Management,Hidden Roles,Map Addition,Network and Route Building,Take That,Team-Based Game,Traitor Game",
+    "categories": "Expansion for Base-game,Bluffing,Card Game,Exploration,Fantasy,Party Game",
+    "min_players": 2,
+    "max_players": 12
+  },
+  {
+    "name": "Sagrada",
+    "image": "https://cf.geekdo-images.com/PZt3EAAGV3dFIVuwMR0AEw__original/img/5ug9EeKlH_ucJEUXaFpTZbBJ1GY=/0x0/filters:format(jpeg)/pic3525224.jpg",
+    "year": 2017,
+    "mechanics": "Contracts,Dice Rolling,End Game Bonuses,Grid Coverage,Open Drafting,Pattern Building,Set Collection,Solo / Solitaire Game,Turn Order: Progressive,Variable Set-up",
+    "categories": "Dice,Puzzle",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Salem 1692",
+    "image": "https://cf.geekdo-images.com/xUurReSy2Amlx4hGj1fPvQ__original/img/XwLUot6yxSoz4j4yorfVSNVPqMw=/0x0/filters:format(jpeg)/pic4204062.jpg",
+    "year": 2015,
+    "mechanics": "Hand Management,Hidden Roles,Player Elimination,Traitor Game,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Party Game,Print & Play",
+    "min_players": 4,
+    "max_players": 12
+  },
+  {
+    "name": "San Juan",
+    "image": "https://cf.geekdo-images.com/kiD03bslLpN_0Qe1LJ8OGg__original/img/rFYh1En1BFLZ3n0Do-BwOnn7efU=/0x0/filters:format(jpeg)/pic174174.jpg",
+    "year": 2004,
+    "mechanics": "Action Drafting,Follow,Hand Management,Market,Multi-Use Cards,Open Drafting,Set Collection,Turn Order: Progressive,Variable Phase Order",
+    "categories": "Card Game,City Building,Economic",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "SCOUT",
+    "image": "https://cf.geekdo-images.com/cf0xxkevbwTGF3VUZymKjg__original/img/vkElrRCPJxy7Q3TH9olpq20egA4=/0x0/filters:format(png)/pic6398727.png",
+    "year": 2019,
+    "mechanics": "Hand Management,Ladder Climbing,Score-and-Reset Game",
+    "categories": "Card Game",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Scrabble",
+    "image": "https://cf.geekdo-images.com/mVmmntn2oQd0PfFrWBvwIQ__original/img/11jrKPiOVTNl5NwX83KGtTZEq40=/0x0/filters:format(jpeg)/pic404651.jpg",
+    "year": 1948,
+    "mechanics": "End Game Bonuses,Hand Management,Spelling,Square Grid,Tile Placement",
+    "categories": "Word Game",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Secret Hitler",
+    "image": "https://cf.geekdo-images.com/rAQ3hIXoH6xDcj41v9iqCg__original/img/7oKwNUYakx3-vHUBLHWVuFNKfl4=/0x0/filters:format(jpeg)/pic5164305.jpg",
+    "year": 2016,
+    "mechanics": "Hidden Roles,Player Elimination,Team-Based Game,Traitor Game,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Humor,Party Game,Political,Print & Play,Spies / Secret Agents",
+    "min_players": 5,
+    "max_players": 10
+  },
+  {
+    "name": "Sequence",
+    "image": "https://cf.geekdo-images.com/VosGBqkOjkhgC2QFS1o3_g__original/img/ZIc1p75HIEOIwtKy9ZIHsP2l0zQ=/0x0/filters:format(jpeg)/pic212893.jpg",
+    "year": 1982,
+    "mechanics": "Hand Management,Pattern Building,Take That,Team-Based Game",
+    "categories": "Abstract Strategy,Card Game",
+    "min_players": 2,
+    "max_players": 12
+  },
+  {
+    "name": "Sequence Dice",
+    "image": "https://cf.geekdo-images.com/MgQdfHPdFvHbh0TQDz8r6A__original/img/nFcX8pABPPs5I4tTepSxpA8la-o=/0x0/filters:format(jpeg)/pic1515804.jpg",
+    "year": 1999,
+    "mechanics": "Dice Rolling,Tile Placement",
+    "categories": "Dice",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Shadow Hunters",
+    "image": "https://cf.geekdo-images.com/_eXzp4yCWA4_b-VmFQf3IA__original/img/Q74kX8HEBSQZLsZ9G_N_C3q3v1o=/0x0/filters:format(jpeg)/pic1215982.jpg",
+    "year": 2005,
+    "mechanics": "Dice Rolling,Hidden Roles,Player Elimination,Team-Based Game,Variable Player Powers",
+    "categories": "Adventure,Bluffing,Card Game,Deduction,Horror,Party Game",
+    "min_players": 4,
+    "max_players": 8
+  },
+  {
+    "name": "Sherlock Holmes and Moriarty's Web",
+    "image": "https://cf.geekdo-images.com/pJbrB_0XHmHG5tIM_aOukg__original/img/I4krTKt8Vj_MW2gdLrcJuz2Cigs=/0x0/filters:format(jpeg)/pic3429522.jpg",
+    "year": 2016,
+    "mechanics": "Cooperative Game,Modular Board,Network and Route Building,Tile Placement,Variable Player Powers",
+    "categories": "Abstract Strategy,Book,Movies / TV / Radio theme,Puzzle",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Side Effects",
+    "image": "https://cf.geekdo-images.com/8mKYBqNze76OgoOjIdNzcg__original/img/76mu8emmPUcNLWfaV8bvzAE_q7Y=/0x0/filters:format(jpeg)/pic7045357.jpg",
+    "year": 2017,
+    "mechanics": "Take That",
+    "categories": "Card Game,Mature / Adult,Party Game,Racing",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "Skull",
+    "image": "https://cf.geekdo-images.com/OPrd2iXm43dir7BwKAMOuQ__original/img/ygPnbmg8FCpA7jO5gXw38uyNQ10=/0x0/filters:format(jpeg)/pic6097488.jpg",
+    "year": 2011,
+    "mechanics": "Auction / Bidding,Bids As Wagers,Hand Management,Player Elimination,Predictive Bid",
+    "categories": "Bluffing,Card Game,Party Game",
+    "min_players": 3,
+    "max_players": 6
+  },
+  {
+    "name": "Space Base",
+    "image": "https://cf.geekdo-images.com/MHhQxXVjiaa6C-04nGiIWw__original/img/QyWen0FVOKD_4wf7Na7fdsMTjis=/0x0/filters:format(jpeg)/pic6640638.jpg",
+    "year": 2018,
+    "mechanics": "Dice Rolling,Open Drafting,Random Production",
+    "categories": "Dice,Science Fiction,Space Exploration",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Space Base: Biodome",
+    "image": "https://cf.geekdo-images.com/KuCzNgxIPkyX634uqcEWsQ__original/img/uGmb9ISkuBUg1EwuOhhMXio235o=/0x0/filters:format(png)/pic5727922.png",
+    "year": 2021,
+    "mechanics": "Dice Rolling,Open Drafting",
+    "categories": "Expansion for Base-game,Science Fiction,Space Exploration",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Space Base: Dreadnaught Promo Pack",
+    "image": "https://cf.geekdo-images.com/zhKkCXcVZIWU0Ex4JTrR9A__original/img/7YtGQRyx92scPtKGsJmB-EOc3xg=/0x0/filters:format(jpeg)/pic4811355.jpg",
+    "year": 2019,
+    "mechanics": "Dice Rolling,Open Drafting",
+    "categories": "Expansion for Base-game,Dice,Science Fiction,Space Exploration",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Space Base: The Emergence of Shy Pluto",
+    "image": "https://cf.geekdo-images.com/NsArzZ0HTrcsoYru1eyeMg__original/img/2KYqSb0qYOxHmwS8KGnPCWL_ftM=/0x0/filters:format(jpeg)/pic6456824.jpg",
+    "year": 2019,
+    "mechanics": "Dice Rolling,Open Drafting,Scenario / Mission / Campaign Game",
+    "categories": "Expansion for Base-game,Dice,Science Fiction,Space Exploration",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Splendor",
+    "image": "https://cf.geekdo-images.com/vNFe4JkhKAERzi4T0Ntwpw__original/img/rqcUdtu_N4v-SpI96XVmpYHnJww=/0x0/filters:format(png)/pic8234167.png",
+    "year": 2014,
+    "mechanics": "Contracts,Open Drafting,Race,Set Collection",
+    "categories": "Card Game,Economic,Renaissance",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Splendor Duel",
+    "image": "https://cf.geekdo-images.com/V1PyFDPNFY4bJFgreLPxmQ__original/img/NelFMJToi6WYyDQheBZiwCP7-qE=/0x0/filters:format(jpeg)/pic6929347.jpg",
+    "year": 2022,
+    "mechanics": "Contracts,Open Drafting,Race,Set Collection",
+    "categories": "Card Game,Economic,Renaissance",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Splendor: Cities of Splendor",
+    "image": "https://cf.geekdo-images.com/H7YUcZPxhbq2fPuzuxODlg__original/img/vFef8CbVK4ldaHq3Qt0y5QmVAOw=/0x0/filters:format(jpeg)/pic3711701.jpg",
+    "year": 2017,
+    "mechanics": "Open Drafting,Set Collection",
+    "categories": "Card Game,Economic,Expansion for Base-game,Renaissance",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Spots",
+    "image": "https://cf.geekdo-images.com/TCBUzmSNUYw_yqJAXGWnNQ__original/img/GklWmrbqMips7ref85Pa-X5eNQQ=/0x0/filters:format(png)/pic7592453.png",
+    "year": 2022,
+    "mechanics": "Action Drafting,Contracts,Dice Rolling,Increase Value of Unchosen Resources,Push Your Luck,Race,Re-rolling and Locking,Set Collection,Variable Set-up",
+    "categories": "Animals,Card Game,Dice",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Sriracha: The Game",
+    "image": "https://cf.geekdo-images.com/zEufypfbX_6xfenFgaCRPw__original/img/IFM6DBYNukZCruug8E52KgJXIVg=/0x0/filters:format(jpeg)/pic6539948.jpg",
+    "year": 2021,
+    "mechanics": "Pattern Recognition,Real-Time",
+    "categories": "Action / Dexterity,Card Game",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Star Wars: The Deckbuilding Game",
+    "image": "https://cf.geekdo-images.com/U6scsOGrPtVym4nCLaYjyw__original/img/bPFq87JbA919A2vxks_PFF2DwsY=/0x0/filters:format(png)/pic7387735.png",
+    "year": 2023,
+    "mechanics": "Deck, Bag, and Pool Building,Open Drafting,Tug of War",
+    "categories": "Card Game,Fighting,Movies / TV / Radio theme,Science Fiction",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Star Wars: The Deckbuilding Game \u00e2\u20ac\u201c Clone Wars Edition",
+    "image": "https://cf.geekdo-images.com/IUB2pVEHP164aYDqsRAJuQ__original/img/7wwt5Pht6dZSAtJK-IkgqBKZjAU=/0x0/filters:format(jpeg)/pic8273095.jpg",
+    "year": 2024,
+    "mechanics": "Deck, Bag, and Pool Building,Open Drafting,Tug of War",
+    "categories": "Card Game,Fighting,Movies / TV / Radio theme,Science Fiction",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Starship Merchants",
+    "image": "https://cf.geekdo-images.com/BZx4PWDgSh4KasiVWehYEA__original/img/1X2foBAIREm2rwLab7xH8hOynio=/0x0/filters:format(jpeg)/pic1223615.jpg",
+    "year": 2012,
+    "mechanics": "Commodity Speculation,Pick-up and Deliver,Track Movement",
+    "categories": "Economic,Science Fiction,Space Exploration,Transportation",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Sub Terra II: Arima's Light",
+    "image": "https://cf.geekdo-images.com/FLbdvOBTYWi8Tsbp6KvN2w__original/img/jxZDesAup_KcvM5FrhVhuvh_3js=/0x0/filters:format(jpeg)/pic7257592.jpg",
+    "year": 2023,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Grid Movement,Modular Board,Network and Route Building,Pick-up and Deliver,Square Grid,Tile Placement,Variable Player Powers",
+    "categories": "Expansion for Base-game,Adventure,Ancient,Exploration,Fantasy,Horror,Mythology",
+    "min_players": 1,
+    "max_players": 6
+  },
+  {
+    "name": "Sub Terra II: Inferno's Edge",
+    "image": "https://cf.geekdo-images.com/IPMyu6Yj1j-fuQt0hgHINw__original/img/EJf4Ogge9qYHFLGzxcAAYTkGFhU=/0x0/filters:format(jpeg)/pic4933104.jpg",
+    "year": 2023,
+    "mechanics": "Action Points,Cooperative Game,Dice Rolling,Grid Movement,Map Addition,Modular Board,Network and Route Building,Pick-up and Deliver,Solo / Solitaire Game,Tile Placement,Variable Player Powers",
+    "categories": "Adventure,Dice,Exploration,Fantasy,Horror,Mythology",
+    "min_players": 1,
+    "max_players": 6
+  },
+  {
+    "name": "Sushi Go!",
+    "image": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__original/img/5vRsn2TT9eJmq27i9HtLWKpB_xs=/0x0/filters:format(jpeg)/pic1900075.jpg",
+    "year": 2013,
+    "mechanics": "Closed Drafting,End Game Bonuses,Hand Management,Score-and-Reset Game,Set Collection,Simultaneous Action Selection",
+    "categories": "Card Game,Party Game",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Swindler",
+    "image": "https://cf.geekdo-images.com/VWO_KBIilHuCCsbeg64cfw__original/img/VyIXO6pOZ1EaXKtlfD2RWOkaslo=/0x0/filters:format(jpeg)/pic6985897.jpg",
+    "year": 2022,
+    "mechanics": "Push Your Luck,Take That",
+    "categories": "Economic",
+    "min_players": 2,
+    "max_players": 4
+  },
+  {
+    "name": "Taboo",
+    "image": "https://cf.geekdo-images.com/TdOB9V-wTf0LenXk8QWo-A__original/img/mhYaJYFxGrVZaP7ZL08ZuFJj5Ak=/0x0/filters:format(jpeg)/pic8377520.jpg",
+    "year": 1989,
+    "mechanics": "Communication Limits,Team-Based Game",
+    "categories": "Party Game,Real-time,Word Game",
+    "min_players": 4,
+    "max_players": 10
+  },
+  {
+    "name": "Telestrations",
+    "image": "https://cf.geekdo-images.com/Dd94J37Oi1tgL7HAAaOfAQ__original/img/SAMxnv21q2rwvViEOu2nti4H0Is=/0x0/filters:format(jpeg)/pic8855812.jpg",
+    "year": 2009,
+    "mechanics": "Drawing,Paper-and-Pencil",
+    "categories": "Humor,Party Game,Real-time",
+    "min_players": 4,
+    "max_players": 8
+  },
+  {
+    "name": "Telestrations: After Dark",
+    "image": "https://cf.geekdo-images.com/lxSrSu2-x2PcDwi78SACjA__original/img/eCKJZh3dTN8MdEYAN6hy_LMyxR0=/0x0/filters:format(jpeg)/pic2564213.jpg",
+    "year": 2015,
+    "mechanics": "Line Drawing,Paper-and-Pencil",
+    "categories": "Humor,Mature / Adult,Party Game,Real-time",
+    "min_players": 4,
+    "max_players": 8
+  },
+  {
+    "name": "Terraforming Mars",
+    "image": "https://cf.geekdo-images.com/wg9oOLcsKvDesSUdZQ4rxw__original/img/thIqWDnH9utKuoKVEUqveDixprI=/0x0/filters:format(jpeg)/pic3536616.jpg",
+    "year": 2016,
+    "mechanics": "Closed Drafting,Contracts,End Game Bonuses,Hand Management,Hexagon Grid,Income,Solo / Solitaire Game,Tags,Take That,Tile Placement,Turn Order: Progressive,Variable Player Powers,Variable Set-up",
+    "categories": "Civilization,Economic,Environmental,Industry / Manufacturing,Science Fiction,Space Exploration,Territory Building",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Terraforming Mars: Prelude",
+    "image": "https://cf.geekdo-images.com/2qrpbgsKEcvu5RLXpb6fgw__original/img/aJDspE-4X4Qyn9ViaBrXd-P7IJw=/0x0/filters:format(jpeg)/pic4137234.jpg",
+    "year": 2018,
+    "mechanics": "Hand Management,Open Drafting,Solo / Solitaire Game,Tile Placement",
+    "categories": "Expansion for Base-game,Economic,Environmental,Industry / Manufacturing,Science Fiction",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Tesseract",
+    "image": "https://cf.geekdo-images.com/5l5wizLRAMBFgNUugy3-wQ__original/img/uJAVu9jnjirZpw5b4fNpYr8Fa_g=/0x0/filters:format(jpeg)/pic7017158.jpg",
+    "year": 2023,
+    "mechanics": "Action Points,Cooperative Game,Set Collection,Solo / Solitaire Game,Sudden Death Ending,Variable Player Powers",
+    "categories": "Dice,Puzzle,Science Fiction",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Throw Throw Burrito",
+    "image": "https://cf.geekdo-images.com/5ClVKrQcLkzRdBGiEfjevQ__original/img/NDGN_eKZmO7uJD0l5JIKJkAX24o=/0x0/filters:format(jpeg)/pic7073068.jpg",
+    "year": 2019,
+    "mechanics": "Real-Time,Set Collection,Take That",
+    "categories": "Action / Dexterity,Card Game,Party Game",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Ticket to Ride",
+    "image": "https://cf.geekdo-images.com/kdWYkW-7AqG63HhqPL6ekA__original/img/rWF8r4JXXCQQ7QhiWHhmT-rQ3Pc=/0x0/filters:format(jpeg)/pic8937637.jpg",
+    "year": 2004,
+    "mechanics": "Connections,Contracts,End Game Bonuses,Hand Management,Network and Route Building,Open Drafting,Push Your Luck,Set Collection",
+    "categories": "Trains",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "Tortuga 1667",
+    "image": "https://cf.geekdo-images.com/rT6zVN1zRbEMHok5V_zoGQ__original/img/lDlFYDfC2TzfsljzpsvlJCQdapQ=/0x0/filters:format(png)/pic3747083.png",
+    "year": 2017,
+    "mechanics": "Area Movement,Hand Management,Hidden Roles,Team-Based Game,Voting",
+    "categories": "Card Game,Party Game,Pirates",
+    "min_players": 2,
+    "max_players": 9
+  },
+  {
+    "name": "Travel Clue",
+    "image": "https://cf.geekdo-images.com/Tod5-2Px4uYp9wCdA37X_w__original/img/W2X4ZVZvYj6GphLBGFupn1Wwxn0=/0x0/filters:format(jpeg)/pic1219460.jpg",
+    "year": 1990,
+    "mechanics": "Hand Management,Paper-and-Pencil,Roll / Spin and Move",
+    "categories": "Bluffing,Deduction,Murder / Mystery,Travel",
+    "min_players": 2,
+    "max_players": 6
+  },
+  {
+    "name": "Truth Be Told",
+    "image": "https://cf.geekdo-images.com/aaU9ifeq-g-5chf_HAAP0Q__original/img/jaPmhAunDPmGpFDwi54NAZEt2Fw=/0x0/filters:format(jpeg)/pic2606358.jpg",
+    "year": 2009,
+    "mechanics": null,
+    "categories": "Party Game",
+    "min_players": 3,
+    "max_players": 8
+  },
+  {
+    "name": "Two Rooms and a Boom",
+    "image": "https://cf.geekdo-images.com/jmf0M01DsReKLByori6OGg__original/img/GwiB4vBd89GU_aF57BGP-QBnQQc=/0x0/filters:format(png)/pic2335221.png",
+    "year": 2013,
+    "mechanics": "Acting,Elapsed Real Time Ending,Hidden Roles,Real-Time,Team-Based Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Negotiation,Party Game,Print & Play,Real-time,Spies / Secret Agents",
+    "min_players": 6,
+    "max_players": 30
+  },
+  {
+    "name": "Ultimate Werewolf: Artifacts",
+    "image": "https://cf.geekdo-images.com/zQZ7oaiVND67tN29Cyj2eg__original/img/H__cCN2NPSRO6xzfP1jv9eHVtAU=/0x0/filters:format(png)/pic2060080.png",
+    "year": 2011,
+    "mechanics": "Hand Management,Player Elimination,Role Playing,Storytelling,Team-Based Game,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Expansion for Base-game,Bluffing,Card Game,Deduction,Horror,Murder / Mystery,Negotiation,Party Game",
+    "min_players": 5,
+    "max_players": 40
+  },
+  {
+    "name": "Ultimate Werewolf: Deluxe Edition",
+    "image": "https://cf.geekdo-images.com/dncdxD1g4dxMh9e8oKlzbg__original/img/o-44FqDtvZ28uqX_V_rcpEnzqsI=/0x0/filters:format(png)/pic1878492.png",
+    "year": 2014,
+    "mechanics": "Player Elimination,Role Playing,Team-Based Game,Traitor Game,Variable Player Powers,Voting",
+    "categories": "Bluffing,Card Game,Deduction,Horror,Murder / Mystery,Negotiation,Party Game",
+    "min_players": 5,
+    "max_players": 75
+  },
+  {
+    "name": "UNO",
+    "image": "https://cf.geekdo-images.com/-DHiHBBSnvaLu0Do8CIykQ__original/img/fRfoyWezpQsumExNKVxf1cwtJfg=/0x0/filters:format(jpeg)/pic8204165.jpg",
+    "year": 1971,
+    "mechanics": "Hand Management,Lose a Turn,Matching,Take That",
+    "categories": "Card Game,Children's Game,Comic Book / Strip,Movies / TV / Radio theme,Number",
+    "min_players": 2,
+    "max_players": 10
+  },
+  {
+    "name": "Unstable Unicorns",
+    "image": "https://cf.geekdo-images.com/8_5xvpsrrX5JVzO7eBLSgw__original/img/XkKaT-quh8xGl2uHD5zULSWTpuM=/0x0/filters:format(jpeg)/pic3912914.jpg",
+    "year": 2017,
+    "mechanics": "Hand Management,Set Collection,Take That",
+    "categories": "Card Game,Humor,Party Game",
+    "min_players": 2,
+    "max_players": 8
+  },
+  {
+    "name": "Vitreum",
+    "image": "https://cf.geekdo-images.com/pDYW2ei_vJesRjtpjqSjxA__original/img/hNsZ5DNc0iiSlicFeSK9pxwvmLU=/0x0/filters:format(jpeg)/pic7732014.jpg",
+    "year": 2023,
+    "mechanics": "Paper-and-Pencil,Pattern Building,Solo / Solitaire Game,Tile Placement",
+    "categories": "Dice,Print & Play",
+    "min_players": 1,
+    "max_players": 99
+  },
+  {
+    "name": "Wavelength",
+    "image": "https://cf.geekdo-images.com/z4fbPdmJg_5yphJEvql4ZA__original/img/bP1gM8RC-o5iz20_WazBaBNDHnU=/0x0/filters:format(png)/pic4552862.png",
+    "year": 2019,
+    "mechanics": "Race,Targeted Clues,Team-Based Game",
+    "categories": "Party Game",
+    "min_players": 2,
+    "max_players": 12
+  },
+  {
+    "name": "Whirling Witchcraft",
+    "image": "https://cf.geekdo-images.com/Vghbon6jnyUg6oPQju7DyQ__original/img/mXoGk0Cpiww8k1OpjyCkC3M6FAM=/0x0/filters:format(jpeg)/pic6088814.jpg",
+    "year": 2021,
+    "mechanics": "Simultaneous Action Selection,Variable Player Powers",
+    "categories": "Fantasy",
+    "min_players": 2,
+    "max_players": 5
+  },
+  {
+    "name": "The White Castle",
+    "image": "https://cf.geekdo-images.com/qXT1U-nFh9PE8ujfdmI7dA__original/img/jzmifZJ0Sg2Js7hmQjzX7bEHVBY=/0x0/filters:format(jpeg)/pic7754663.jpg",
+    "year": 2023,
+    "mechanics": "Action Drafting,Area Movement,Dice Rolling,End Game Bonuses,Income,Melding and Splaying,Multi-Use Cards,Open Drafting,Race,Resource Queue,Solo / Solitaire Game,Variable Set-up,Worker Placement,Worker Placement with Dice Workers",
+    "categories": "Dice,Economic",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "The White Castle: Matcha",
+    "image": "https://cf.geekdo-images.com/xPO9VCD5-KeLzukaWVTzGw__original/img/7rW0aqO1lkhBCrrQUM9XSkKQSbI=/0x0/filters:format(jpeg)/pic8179939.jpg",
+    "year": 2024,
+    "mechanics": "Action Drafting,Dice Rolling,Multi-Use Cards,Open Drafting,Solo / Solitaire Game,Worker Placement with Dice Workers",
+    "categories": "Expansion for Base-game,Dice,Economic",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "The White Castle: Promo 1",
+    "image": "https://cf.geekdo-images.com/vhM76SvY-D5dWLsc2qpwag__original/img/PD0pW50YDWdLETzRq9vWwgsX-8A=/0x0/filters:format(jpeg)/pic7789902.jpg",
+    "year": 2023,
+    "mechanics": "Worker Placement,Worker Placement with Dice Workers",
+    "categories": "Expansion for Base-game,Dice,Economic",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "The White Castle: Promo 2",
+    "image": "https://cf.geekdo-images.com/lcZpoaNkfp9-htwddRxOUA__original/img/0iWirQf4MEU_aPOSYG4srfXfRcc=/0x0/filters:format(jpeg)/pic7779333.jpg",
+    "year": 2023,
+    "mechanics": null,
+    "categories": "Expansion for Base-game",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "The White Castle: Promo 3",
+    "image": "https://cf.geekdo-images.com/IbKKRCrqWtIcKmUvs3-RRQ__original/img/mqgQmPWZm2bI24FZCMqExTtL3oE=/0x0/filters:format(png)/pic8634933.png",
+    "year": 2024,
+    "mechanics": null,
+    "categories": "Expansion for Base-game",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "The White Castle: Promo 4",
+    "image": "https://cf.geekdo-images.com/0gJAKlhHv0mkFxLEzSBp5w__original/img/dvfrk4uQnh5gubXFrn-aU1IoD4A=/0x0/filters:format(jpeg)/pic8498653.jpg",
+    "year": 2024,
+    "mechanics": "Action Drafting,Dice Rolling,Multi-Use Cards,Open Drafting,Solo / Solitaire Game,Variable Set-up,Worker Placement,Worker Placement with Dice Workers",
+    "categories": "Dice,Economic",
+    "min_players": 1,
+    "max_players": 4
+  },
+  {
+    "name": "Wingspan",
+    "image": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__original/img/cI782Zis9cT66j2MjSHKJGnFPNw=/0x0/filters:format(jpeg)/pic4458123.jpg",
+    "year": 2019,
+    "mechanics": "Action Queue,Dice Rolling,End Game Bonuses,Hand Management,Once-Per-Game Abilities,Open Drafting,Set Collection,Solo / Solitaire Game,Turn Order: Progressive",
+    "categories": "Animals,Card Game,Educational",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Wingspan: European Expansion",
+    "image": "https://cf.geekdo-images.com/7izK8WM_bgtvBzxQvLGz-A__original/img/NFkKrFCKJ1YUC1x7bpx-WVDhLq0=/0x0/filters:format(jpeg)/pic4982682.jpg",
+    "year": 2019,
+    "mechanics": "Dice Rolling,End Game Bonuses,Hand Management,Open Drafting,Set Collection",
+    "categories": "Expansion for Base-game,Animals,Economic,Educational",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Wingspan: Oceania Expansion",
+    "image": "https://cf.geekdo-images.com/Nl_5PvrmI6aS-1qqiJ6JAw__original/img/Y4F8LD6FKN82ERsoe92o25oAF2E=/0x0/filters:format(png)/pic5685481.png",
+    "year": 2020,
+    "mechanics": "Cooperative Game,Dice Rolling,Hand Management,Open Drafting,Set Collection,Solo / Solitaire Game",
+    "categories": "Animals,Economic,Educational,Expansion for Base-game",
+    "min_players": 1,
+    "max_players": 5
+  },
+  {
+    "name": "Witch Hunt",
+    "image": "https://cf.geekdo-images.com/D4pJ5MWHt7-mPhLfxLRmaw__original/img/NKV6wnWiKVkhhseMRXEqoIG8Bec=/0x0/filters:format(png)/pic3226092.png",
+    "year": 2016,
+    "mechanics": "Variable Player Powers",
+    "categories": "Deduction,Party Game,Print & Play",
+    "min_players": 7,
+    "max_players": 22
+  },
+  {
+    "name": "Witch Trial",
+    "image": "https://cf.geekdo-images.com/FHFH000qKKcZCysnlyB_4A__original/img/8Mx3-7EpR0n5jlqzM50UFJyUNVo=/0x0/filters:format(jpeg)/pic576325.jpg",
+    "year": 2001,
+    "mechanics": null,
+    "categories": "Card Game,Negotiation",
+    "min_players": 3,
+    "max_players": 7
+  },
+  {
+    "name": "Word Wars III: A game of Word Wars",
+    "image": "https://cf.geekdo-images.com/a2JRiytS0fft-cw34HZyQA__original/img/8PployQjAATsmZRwZXwxn2WjiKA=/0x0/filters:format(jpeg)/pic6351313.jpg",
+    "year": 1992,
+    "mechanics": "Grid Movement,Square Grid",
+    "categories": "Abstract Strategy,Word Game",
+    "min_players": 2,
+    "max_players": 2
+  },
+  {
+    "name": "Yahtzee",
+    "image": "https://cf.geekdo-images.com/dp-pJkUemCjhrwi9QItrPA__original/img/eeYPdva8ti4Hi2PYxkTLRPrtfKk=/0x0/filters:format(jpeg)/pic378237.jpg",
+    "year": 1956,
+    "mechanics": "Dice Rolling,Paper-and-Pencil,Push Your Luck,Re-rolling and Locking,Set Collection",
+    "categories": "Children's Game,Comic Book / Strip,Dice,Movies / TV / Radio theme,Music,Travel",
+    "min_players": 2,
+    "max_players": 10
+  }
+]

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Board Game Collection</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>🎲 Board Game Collection</h1>
+
+  <input type="text" id="searchInput" placeholder="Search games..." />
+  <select id="categoryFilter">
+    <option value="">All Categories</option>
+  </select>
+  <button onclick="rollDie()">Roll a Die 🎲</button>
+  <button onclick="startTimer()">Start 1-Minute Timer ⏱️</button>
+  <button onclick="generateLuckyGame()">Lucky Game 🍀</button>
+  <input type="text" id="scrabbleInput" placeholder="Scrabble Word Lookup" />
+  <button onclick="lookupScrabble()">Lookup Word 📚</button>
+  <select id="colorSelector">
+    <option value="Red">Red</option>
+    <option value="Blue">Blue</option>
+    <option value="Green">Green</option>
+    <option value="Yellow">Yellow</option>
+  </select>
+  <button onclick="selectFirstPlayer()">Select First Player 🎨</button>
+
+  <div id="timerDisplay"></div>
+  <div id="results"></div>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
